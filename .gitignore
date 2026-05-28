@@ -1,0 +1,23 @@
+# Google Drive 系統檔
+desktop.ini
+*.tmp
+~$*
+Thumbs.db
+
+# 敏感資料
+.env
+*.key
+credentials.*
+*.p12
+*.pem
+
+# Claude Code 本地設定（含 permissions、可能記錄 token，絕不上雲）
+.claude/
+
+# Node.js
+node_modules/
+package-lock.json
+
+# 案件資料（去識別化前的原始資料）
+raw-data/
+*.xlsx~
