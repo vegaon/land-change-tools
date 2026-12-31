@@ -1,0 +1,1478 @@
+{
+  "city": "X",
+  "cityName": "澎湖縣",
+  "generated": "2026-11-21",
+  "towns": [
+    {
+      "id": "01",
+      "name": "馬公市",
+      "sections": [
+        {
+          "id": "0001",
+          "name": "馬公段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0003",
+          "name": "火燒坪段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0006",
+          "name": "文澳段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0009",
+          "name": "東衛段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0010",
+          "name": "宅腳嶼段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0012",
+          "name": "石泉段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0013",
+          "name": "菜園段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0014",
+          "name": "雙頭掛段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0015",
+          "name": "烏崁段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0016",
+          "name": "鐵線尾段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0017",
+          "name": "雞母塢段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0018",
+          "name": "井子垵段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0019",
+          "name": "鎖管港段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0020",
+          "name": "豬母水段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0021",
+          "name": "嵵裡段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0022",
+          "name": "風櫃尾段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0023",
+          "name": "虎井段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0024",
+          "name": "桶盤段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0081",
+          "name": "埕東段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0082",
+          "name": "文化段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0083",
+          "name": "西澳段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0085",
+          "name": "埕中段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0086",
+          "name": "埕西段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0089",
+          "name": "光榮段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0090",
+          "name": "文光段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0091",
+          "name": "春暉段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0092",
+          "name": "東澳段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0093",
+          "name": "南澳段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0094",
+          "name": "案山段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0095",
+          "name": "四維段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0096",
+          "name": "五福段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0097",
+          "name": "六合段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0098",
+          "name": "國宅段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0099",
+          "name": "海堤段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0100",
+          "name": "北極段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0101",
+          "name": "雙湖段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0102",
+          "name": "文石段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0103",
+          "name": "文寮段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0104",
+          "name": "中山段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0105",
+          "name": "北澳段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0106",
+          "name": "中衛段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0107",
+          "name": "文東段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0108",
+          "name": "安宅段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0109",
+          "name": "光華段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0110",
+          "name": "興崁段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0111",
+          "name": "東衛段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0115",
+          "name": "烏崁新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0118",
+          "name": "興仁段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0119",
+          "name": "鐵線段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0128",
+          "name": "鎖港南段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0129",
+          "name": "鎖港西段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0130",
+          "name": "山水東段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0131",
+          "name": "山水北段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0132",
+          "name": "山水南段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0133",
+          "name": "山水西段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0134",
+          "name": "五德東段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0144",
+          "name": "興仁南段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0160",
+          "name": "中央嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0161",
+          "name": "四角嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0162",
+          "name": "雞籠嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0240",
+          "name": "五德西段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0241",
+          "name": "井垵東段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0242",
+          "name": "井垵西段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0243",
+          "name": "嵵裡新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0244",
+          "name": "風櫃東段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0245",
+          "name": "風櫃西段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0281",
+          "name": "光榮新段",
+          "officeCode": "XA"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "湖西鄉",
+      "sections": [
+        {
+          "id": "0025",
+          "name": "湖西段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0026",
+          "name": "湖東段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0027",
+          "name": "南寮段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0028",
+          "name": "北寮段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0029",
+          "name": "菓葉段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0030",
+          "name": "良文港(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0031",
+          "name": "尖山段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0032",
+          "name": "林投段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0033",
+          "name": "隘門段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0034",
+          "name": "太武段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0035",
+          "name": "大城北段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0036",
+          "name": "青螺段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0037",
+          "name": "白猿坑段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0038",
+          "name": "西溪段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0039",
+          "name": "紅羅罩段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0040",
+          "name": "港底段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0041",
+          "name": "東石段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0042",
+          "name": "沙港段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0043",
+          "name": "土地公前(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0044",
+          "name": "鼎灣段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0045",
+          "name": "潭邊段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0046",
+          "name": "港子尾段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0047",
+          "name": "西寮段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0048",
+          "name": "中寮段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0112",
+          "name": "機場段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0116",
+          "name": "隘門新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0117",
+          "name": "太武新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0120",
+          "name": "龍門南段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0121",
+          "name": "龍門北段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0122",
+          "name": "林投南段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0123",
+          "name": "林投北段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0124",
+          "name": "尖山南段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0125",
+          "name": "尖山中段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0126",
+          "name": "查某嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0127",
+          "name": "龍門西段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0163",
+          "name": "錠鉤嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0164",
+          "name": "雞善嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0165",
+          "name": "查埔嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0166",
+          "name": "香爐嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0167",
+          "name": "番黍仔尾嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0168",
+          "name": "赤嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0169",
+          "name": "溪塭段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0170",
+          "name": "鼓架嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0171",
+          "name": "雁情嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0227",
+          "name": "太武西段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0228",
+          "name": "成功北段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0229",
+          "name": "成功南段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0230",
+          "name": "城北段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0234",
+          "name": "沙港北段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0235",
+          "name": "沙港南段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0236",
+          "name": "鼎灣新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0237",
+          "name": "潭邊新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0238",
+          "name": "許家段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0239",
+          "name": "中西段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0246",
+          "name": "湖西北段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0247",
+          "name": "湖西南段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0248",
+          "name": "湖東新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0249",
+          "name": "南寮新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0250",
+          "name": "青螺新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0251",
+          "name": "白坑段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0252",
+          "name": "南寮北段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0253",
+          "name": "南寮南段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0254",
+          "name": "北寮新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0255",
+          "name": "菓葉新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0256",
+          "name": "龍門段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0257",
+          "name": "尖山北段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0258",
+          "name": "紅羅段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0259",
+          "name": "西溪新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0260",
+          "name": "東石新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0261",
+          "name": "沙港東段",
+          "officeCode": "XA"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "白沙鄉",
+      "sections": [
+        {
+          "id": "0049",
+          "name": "後寮段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0050",
+          "name": "小赤崁段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0051",
+          "name": "通梁段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0052",
+          "name": "鎮海段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0053",
+          "name": "港尾段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0054",
+          "name": "瓦硐段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0055",
+          "name": "鳥嶼段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0056",
+          "name": "大倉段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0057",
+          "name": "岐頭段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0058",
+          "name": "城前段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0059",
+          "name": "大赤崁段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0060",
+          "name": "中屯段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0061",
+          "name": "港子段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0062",
+          "name": "吉貝段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0087",
+          "name": "姑婆嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0088",
+          "name": "險礁嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0137",
+          "name": "赤崁北段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0138",
+          "name": "赤崁西段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0139",
+          "name": "赤崁中段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0140",
+          "name": "赤崁南段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0141",
+          "name": "小赤段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0142",
+          "name": "上瓦硐段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0143",
+          "name": "下瓦硐段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0145",
+          "name": "後寮南段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0146",
+          "name": "後寮西段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0147",
+          "name": "通梁東段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0148",
+          "name": "通梁中段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0149",
+          "name": "通梁南段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0150",
+          "name": "通梁西段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0172",
+          "name": "過嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0173",
+          "name": "鐵砧嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0174",
+          "name": "土地公嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0175",
+          "name": "大白沙嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0176",
+          "name": "金嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0177",
+          "name": "屈爪嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0178",
+          "name": "毛司嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0179",
+          "name": "北礁嶼",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0180",
+          "name": "白沙嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0181",
+          "name": "毛常嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0182",
+          "name": "南面掛嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0183",
+          "name": "小龍段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0184",
+          "name": "雞頭嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0185",
+          "name": "坪嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0186",
+          "name": "草嶼一段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0187",
+          "name": "大礁段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0188",
+          "name": "小嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0189",
+          "name": "小屈爪段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0190",
+          "name": "澎澎灘段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0191",
+          "name": "流迴礁段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0192",
+          "name": "大磽嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0193",
+          "name": "龍頭礁段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0194",
+          "name": "順風礁段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0195",
+          "name": "白賊嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0196",
+          "name": "小列嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0197",
+          "name": "印仔段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0198",
+          "name": "二磽礁段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0199",
+          "name": "半年礁段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0231",
+          "name": "吉貝東段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0232",
+          "name": "吉貝西段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0233",
+          "name": "目斗嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0262",
+          "name": "中屯新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0263",
+          "name": "講美段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0264",
+          "name": "城前新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0265",
+          "name": "鎮海新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0266",
+          "name": "港子西段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0267",
+          "name": "鳥嶼新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0276",
+          "name": "港子新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0277",
+          "name": "岐頭新段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0278",
+          "name": "瓦硐南段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0279",
+          "name": "後寮東段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0280",
+          "name": "後寮北段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0286",
+          "name": "後寮中段",
+          "officeCode": "XA"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "西嶼鄉",
+      "sections": [
+        {
+          "id": "0063",
+          "name": "小池角段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0064",
+          "name": "二崁段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0065",
+          "name": "合界頭段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0066",
+          "name": "竹篙灣段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0067",
+          "name": "大池角段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0068",
+          "name": "內垵段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0069",
+          "name": "緝馬灣段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0070",
+          "name": "橫礁段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0071",
+          "name": "外垵段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0151",
+          "name": "外垵一段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0152",
+          "name": "外垵二段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0153",
+          "name": "二崁南段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0154",
+          "name": "二崁北段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0155",
+          "name": "外垵三段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0156",
+          "name": "內垵一段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0157",
+          "name": "內垵二段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0158",
+          "name": "內垵三段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0159",
+          "name": "赤馬一段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0200",
+          "name": "海墘嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0268",
+          "name": "合界段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0269",
+          "name": "竹灣段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0270",
+          "name": "小門段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0271",
+          "name": "大池段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0272",
+          "name": "池西段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0273",
+          "name": "池東段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0274",
+          "name": "赤馬二段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0275",
+          "name": "橫礁新段",
+          "officeCode": "XA"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "name": "望安鄉",
+      "sections": [
+        {
+          "id": "0072",
+          "name": "望安段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0073",
+          "name": "水垵段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0074",
+          "name": "花宅段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0075",
+          "name": "將軍澳段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0076",
+          "name": "嶼坪段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0077",
+          "name": "東吉段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0078",
+          "name": "花嶼段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0079",
+          "name": "西吉段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0135",
+          "name": "草嶼段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0136",
+          "name": "南塭段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0201",
+          "name": "狗沙仔段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0202",
+          "name": "金瓜仔礁段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0203",
+          "name": "船帆嶼礁段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0204",
+          "name": "後袋仔段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0205",
+          "name": "馬鞍山嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0206",
+          "name": "大貓嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0207",
+          "name": "小貓嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0208",
+          "name": "頭巾嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0209",
+          "name": "二塭段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0210",
+          "name": "鋤頭嶼段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0211",
+          "name": "鐘仔段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0212",
+          "name": "船後礁段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0213",
+          "name": "天台山塭段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0214",
+          "name": "籠塭段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0215",
+          "name": "凹門礁段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0216",
+          "name": "北塭段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0217",
+          "name": "白沙塭段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0218",
+          "name": "鐵砧段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0219",
+          "name": "香爐段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0220",
+          "name": "柴垵塭段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0221",
+          "name": "豬母礁段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0222",
+          "name": "大塭段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0223",
+          "name": "酒甕礁段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0224",
+          "name": "南塭二段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0225",
+          "name": "草嶼二段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0226",
+          "name": "南塭一段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0287",
+          "name": "望安一段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0288",
+          "name": "望安二段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0289",
+          "name": "花宅一段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0290",
+          "name": "水垵一段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0291",
+          "name": "水垵二段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0292",
+          "name": "將軍段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0293",
+          "name": "花宅二段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0294",
+          "name": "花嶼新段",
+          "officeCode": "XA"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "name": "七美鄉",
+      "sections": [
+        {
+          "id": "0080",
+          "name": "大嶼段(舊)",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0113",
+          "name": "七美一段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0114",
+          "name": "七美二段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0282",
+          "name": "七美三段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0283",
+          "name": "七美四段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0284",
+          "name": "七美五段",
+          "officeCode": "XA"
+        },
+        {
+          "id": "0285",
+          "name": "七美六段",
+          "officeCode": "XA"
+        }
+      ]
+    }
+  ]
+}

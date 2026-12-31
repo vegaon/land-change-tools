@@ -1,0 +1,1673 @@
+{
+  "city": "W",
+  "cityName": "金門縣",
+  "generated": "2026-11-21",
+  "towns": [
+    {
+      "id": "01",
+      "name": "金湖鎮",
+      "sections": [
+        {
+          "id": "0001",
+          "name": "湖段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0002",
+          "name": "湖新市段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0003",
+          "name": "湖尚劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0004",
+          "name": "中四劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0005",
+          "name": "中五劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0006",
+          "name": "中六劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0007",
+          "name": "中七劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0008",
+          "name": "中八劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0009",
+          "name": "北五劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0010",
+          "name": "太湖劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0012",
+          "name": "羅劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0013",
+          "name": "湖后劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0014",
+          "name": "湖高劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0015",
+          "name": "湖東劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0109",
+          "name": "石牌段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0126",
+          "name": "瓊林段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0127",
+          "name": "尚義段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0128",
+          "name": "陳坑段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0129",
+          "name": "漁村段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0130",
+          "name": "湖前段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0131",
+          "name": "新頭段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0132",
+          "name": "小徑段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0133",
+          "name": "夏興段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0134",
+          "name": "塔后段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0135",
+          "name": "太武段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0136",
+          "name": "南雄段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0137",
+          "name": "士校段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0138",
+          "name": "農試所段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0139",
+          "name": "多年段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0140",
+          "name": "峰上段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0141",
+          "name": "料羅段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0142",
+          "name": "庵邊段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0143",
+          "name": "新塘段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0144",
+          "name": "后壟段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0145",
+          "name": "下新厝段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0211",
+          "name": "西埔段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0212",
+          "name": "瓊海段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0247",
+          "name": "太湖劃測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0248",
+          "name": "羅劃測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0257",
+          "name": "東碇段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0258",
+          "name": "北碇段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0265",
+          "name": "新市段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0266",
+          "name": "山外段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0275",
+          "name": "市港段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0301",
+          "name": "瓊義段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0322",
+          "name": "瓊林村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0323",
+          "name": "湖信測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0324",
+          "name": "料羅村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0325",
+          "name": "庵邊測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0326",
+          "name": "后壟測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0327",
+          "name": "陳坑測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0328",
+          "name": "漁村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0329",
+          "name": "小徑村段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0330",
+          "name": "尚義村段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0331",
+          "name": "夏興村段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0332",
+          "name": "塔后村段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0333",
+          "name": "后園村段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0334",
+          "name": "新頭村段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0335",
+          "name": "南雄測段",
+          "officeCode": "WA"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "金沙鎮",
+      "sections": [
+        {
+          "id": "0016",
+          "name": "沙段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0018",
+          "name": "沙港劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0019",
+          "name": "北八劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0020",
+          "name": "北九劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0021",
+          "name": "北九十劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0022",
+          "name": "沙溪一劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0023",
+          "name": "官嶼劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0024",
+          "name": "沙東劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0025",
+          "name": "沙碧劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0026",
+          "name": "沙宅劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0027",
+          "name": "沙田劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0028",
+          "name": "斗門劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0029",
+          "name": "蔡厝劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0030",
+          "name": "中蘭劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0108",
+          "name": "浯坑劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0169",
+          "name": "官澳段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0170",
+          "name": "青嶼段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0171",
+          "name": "西園段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0172",
+          "name": "山后段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0173",
+          "name": "山柄段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0174",
+          "name": "洋山段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0175",
+          "name": "浦邊段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0176",
+          "name": "大山段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0177",
+          "name": "擎天段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0178",
+          "name": "后宅段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0179",
+          "name": "山西段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0180",
+          "name": "碧山段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0181",
+          "name": "英坑段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0182",
+          "name": "榮湖段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0183",
+          "name": "陽宅段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0184",
+          "name": "東珩段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0185",
+          "name": "東店段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0186",
+          "name": "鵲山段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0187",
+          "name": "大洋段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0188",
+          "name": "呂厝村段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0189",
+          "name": "汶沙段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0190",
+          "name": "後山前段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0208",
+          "name": "高坑劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0210",
+          "name": "高陽段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0216",
+          "name": "洋山測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0217",
+          "name": "浦邊測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0218",
+          "name": "青嶼測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0219",
+          "name": "浯坑劃測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0220",
+          "name": "西園測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0221",
+          "name": "后宅測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0222",
+          "name": "官澳測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0223",
+          "name": "蔡厝劃測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0224",
+          "name": "中蘭劃測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0225",
+          "name": "斗門劃測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0249",
+          "name": "高坑劃測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0259",
+          "name": "草嶼段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0260",
+          "name": "后嶼段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0280",
+          "name": "保生段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0281",
+          "name": "汶沙測段",
+          "officeCode": "WA"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "金城鎮",
+      "sections": [
+        {
+          "id": "0031",
+          "name": "城段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0032",
+          "name": "山段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0034",
+          "name": "中一劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0035",
+          "name": "北一劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0036",
+          "name": "墅劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0037",
+          "name": "金城劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0068",
+          "name": "鳳翔段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0069",
+          "name": "旗牌段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0070",
+          "name": "烏土段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0071",
+          "name": "莒光樓段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0073",
+          "name": "官裡段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0074",
+          "name": "古坵段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0075",
+          "name": "賢厝段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0076",
+          "name": "后豐港段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0077",
+          "name": "舊金城段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0078",
+          "name": "山前段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0079",
+          "name": "古井段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0081",
+          "name": "水頭段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0082",
+          "name": "蜈蚣山段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0083",
+          "name": "古崗段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0084",
+          "name": "燕南山段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0085",
+          "name": "珠山段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0086",
+          "name": "東沙段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0087",
+          "name": "歐厝段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0089",
+          "name": "東紅山段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0090",
+          "name": "庵前劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0091",
+          "name": "古塔段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0110",
+          "name": "小西門劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0111",
+          "name": "金門城段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0112",
+          "name": "前水頭段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0113",
+          "name": "賢厝村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0114",
+          "name": "歐厝村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0115",
+          "name": "珠山村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0116",
+          "name": "庵前村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0117",
+          "name": "古坵村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0118",
+          "name": "泗湖村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0119",
+          "name": "前山前段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0120",
+          "name": "夏墅村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0121",
+          "name": "洪門港段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0122",
+          "name": "官路邊段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0123",
+          "name": "吳厝村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0125",
+          "name": "古崗村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0213",
+          "name": "中一段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0214",
+          "name": "北一段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0215",
+          "name": "延平段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0226",
+          "name": "小西門劃測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0227",
+          "name": "庵前劃測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0256",
+          "name": "建功嶼段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0264",
+          "name": "祥豐段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0267",
+          "name": "祥安段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0268",
+          "name": "祥瑞段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0269",
+          "name": "祥和段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0270",
+          "name": "北堤段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0271",
+          "name": "城東段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0272",
+          "name": "城西段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0273",
+          "name": "城北段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0276",
+          "name": "城隍廟段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0277",
+          "name": "天后宮段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0278",
+          "name": "城南段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0279",
+          "name": "奎星樓段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0282",
+          "name": "前水頭測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0283",
+          "name": "夏墅測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0284",
+          "name": "賢聚測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0285",
+          "name": "古區測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0286",
+          "name": "洪門港測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0287",
+          "name": "官路邊測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0290",
+          "name": "金門城測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0291",
+          "name": "古崗村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0292",
+          "name": "珠山村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0293",
+          "name": "歐厝村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0294",
+          "name": "泗湖村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0295",
+          "name": "前山前測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0296",
+          "name": "吳厝村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0297",
+          "name": "庵前村測段",
+          "officeCode": "WA"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "金寧鄉",
+      "sections": [
+        {
+          "id": "0038",
+          "name": "寧段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0039",
+          "name": "寧劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0040",
+          "name": "寧劃中段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0041",
+          "name": "中二劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0042",
+          "name": "中三劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0043",
+          "name": "北二三劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0044",
+          "name": "北四劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0045",
+          "name": "寧安二劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0046",
+          "name": "寧安四劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0047",
+          "name": "寧安五劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0048",
+          "name": "寧湖一劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0049",
+          "name": "寧湖二劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0050",
+          "name": "寧湖三劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0051",
+          "name": "寧湖六劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0052",
+          "name": "寧北一劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0053",
+          "name": "寧古劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0054",
+          "name": "后沙劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0055",
+          "name": "西堡劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0088",
+          "name": "后湖段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0092",
+          "name": "后垵段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0093",
+          "name": "東洲段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0094",
+          "name": "機場段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0095",
+          "name": "寧山段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0096",
+          "name": "中山林段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0097",
+          "name": "青山段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0098",
+          "name": "后盤山段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0099",
+          "name": "西山段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0100",
+          "name": "湖尾段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0101",
+          "name": "大園段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0102",
+          "name": "仁愛段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0103",
+          "name": "長寮段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0104",
+          "name": "煙墩段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0105",
+          "name": "慈湖段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0106",
+          "name": "赤岑段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0107",
+          "name": "龍潭段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0124",
+          "name": "鎮西段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0146",
+          "name": "后盤村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0147",
+          "name": "西浦頭段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0148",
+          "name": "后湖村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0149",
+          "name": "安岐村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0150",
+          "name": "東洲村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0151",
+          "name": "上后垵段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0152",
+          "name": "昔果山段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0153",
+          "name": "西山村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0154",
+          "name": "湖南村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0155",
+          "name": "下后垵段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0156",
+          "name": "山灶村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0157",
+          "name": "下埔下段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0158",
+          "name": "埔邊村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0159",
+          "name": "頂埔下段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0160",
+          "name": "埔后村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0161",
+          "name": "后沙村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0162",
+          "name": "嚨口村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0163",
+          "name": "東坑村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0164",
+          "name": "湖下村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0165",
+          "name": "古寧頭段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0166",
+          "name": "盤山村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0167",
+          "name": "榜林村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0168",
+          "name": "湖尾村段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0229",
+          "name": "北二三劃測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0230",
+          "name": "中三劃測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0231",
+          "name": "西堡劃測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0232",
+          "name": "后沙劃測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0250",
+          "name": "寧湖二劃測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0263",
+          "name": "安西劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0288",
+          "name": "大橋湖峰段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0298",
+          "name": "后湖村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0299",
+          "name": "上后垵測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0300",
+          "name": "下后垵測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0303",
+          "name": "湖尾村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0304",
+          "name": "下埔下測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0305",
+          "name": "埔邊村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0306",
+          "name": "頂埔下測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0307",
+          "name": "湖下村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0308",
+          "name": "東洲村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0309",
+          "name": "山灶村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0310",
+          "name": "東坑村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0311",
+          "name": "嚨口村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0312",
+          "name": "安岐村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0313",
+          "name": "湖南村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0314",
+          "name": "榜林村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0315",
+          "name": "埔后村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0316",
+          "name": "后盤村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0317",
+          "name": "后沙村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0318",
+          "name": "昔果山測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0319",
+          "name": "西山村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0320",
+          "name": "盤山村測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0321",
+          "name": "古寧頭測段",
+          "officeCode": "WA"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "name": "烈嶼鄉",
+      "sections": [
+        {
+          "id": "0056",
+          "name": "烈段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0057",
+          "name": "烈濱劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0059",
+          "name": "中墩段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0060",
+          "name": "后宅段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0061",
+          "name": "南塘段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0062",
+          "name": "東坑段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0063",
+          "name": "黃埔段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0064",
+          "name": "上林段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0065",
+          "name": "西方段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0066",
+          "name": "后頭段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0080",
+          "name": "西方劃段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0193",
+          "name": "九宮段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0194",
+          "name": "龍骨山段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0195",
+          "name": "公園段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0196",
+          "name": "庵下段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0197",
+          "name": "紅山段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0198",
+          "name": "大山頂段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0199",
+          "name": "前埔段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0200",
+          "name": "福上山段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0201",
+          "name": "陵水湖段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0202",
+          "name": "楊厝段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0203",
+          "name": "沙溪段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0204",
+          "name": "東林段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0205",
+          "name": "古廟段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0206",
+          "name": "青岐段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0207",
+          "name": "上庫段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0209",
+          "name": "東面山段(舊)",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0233",
+          "name": "大山頂測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0234",
+          "name": "沙溪測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0235",
+          "name": "楊厝測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0236",
+          "name": "陵水湖測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0237",
+          "name": "前埔測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0238",
+          "name": "福上山測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0239",
+          "name": "紅山測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0240",
+          "name": "烈濱劃測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0241",
+          "name": "公園測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0242",
+          "name": "龍骨山測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0243",
+          "name": "九宮測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0244",
+          "name": "東面山測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0245",
+          "name": "西方劃測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0246",
+          "name": "庵下測段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0251",
+          "name": "大膽段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0252",
+          "name": "二擔段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0253",
+          "name": "復興嶼段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0254",
+          "name": "猛虎嶼段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0255",
+          "name": "獅嶼段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0274",
+          "name": "東園劃段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0289",
+          "name": "麒麟山段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0302",
+          "name": "烈新段",
+          "officeCode": "WA"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "name": "烏坵鄉",
+      "sections": [
+        {
+          "id": "0261",
+          "name": "大坵段",
+          "officeCode": "WA"
+        },
+        {
+          "id": "0262",
+          "name": "小坵段",
+          "officeCode": "WA"
+        }
+      ]
+    }
+  ]
+}

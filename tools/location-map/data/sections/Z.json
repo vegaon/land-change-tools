@@ -1,0 +1,261 @@
+{
+  "city": "Z",
+  "cityName": "連江縣",
+  "generated": "2026-11-21",
+  "towns": [
+    {
+      "id": "01",
+      "name": "南竿鄉",
+      "sections": [
+        {
+          "id": "0001",
+          "name": "復興段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0002",
+          "name": "介壽段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0003",
+          "name": "福沃段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0004",
+          "name": "清水段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0005",
+          "name": "津沙段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0006",
+          "name": "仁愛段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0007",
+          "name": "珠螺段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0008",
+          "name": "馬祖段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0009",
+          "name": "四維段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0010",
+          "name": "黃官嶼段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0011",
+          "name": "劉泉礁段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0012",
+          "name": "鞋礁段",
+          "officeCode": "ZA"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "北竿鄉",
+      "sections": [
+        {
+          "id": "0013",
+          "name": "后沃段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0014",
+          "name": "塘岐段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0015",
+          "name": "橋仔段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0016",
+          "name": "芹壁段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0017",
+          "name": "午沙段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0018",
+          "name": "坂里段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0019",
+          "name": "白沙段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0020",
+          "name": "大坵段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0021",
+          "name": "無名島段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0022",
+          "name": "高登段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0023",
+          "name": "峭頭段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0024",
+          "name": "進嶼段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0035",
+          "name": "亮島段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0036",
+          "name": "浪岩段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0039",
+          "name": "三連嶼段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0040",
+          "name": "中島段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0041",
+          "name": "白廟段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0042",
+          "name": "老鼠段",
+          "officeCode": "ZA"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "莒光鄉",
+      "sections": [
+        {
+          "id": "0025",
+          "name": "福正段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0026",
+          "name": "大坪段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0027",
+          "name": "田沃段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0028",
+          "name": "青帆段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0029",
+          "name": "犀牛嶼段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0030",
+          "name": "大嶼段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0031",
+          "name": "林坳段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0032",
+          "name": "蛇山段",
+          "officeCode": "ZA"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "東引鄉",
+      "sections": [
+        {
+          "id": "0034",
+          "name": "西引段(舊)",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0037",
+          "name": "東引東段(舊)",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0038",
+          "name": "東引西段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0043",
+          "name": "南引段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0044",
+          "name": "北固礁段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0045",
+          "name": "中清段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0046",
+          "name": "樂華段",
+          "officeCode": "ZA"
+        },
+        {
+          "id": "0047",
+          "name": "中柳段",
+          "officeCode": "ZA"
+        }
+      ]
+    }
+  ]
+}

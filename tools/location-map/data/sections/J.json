@@ -1,0 +1,3330 @@
+{
+  "city": "J",
+  "cityName": "新竹縣",
+  "generated": "2026-11-21",
+  "towns": [
+    {
+      "id": "02",
+      "name": "竹東鎮",
+      "sections": [
+        {
+          "id": "0500",
+          "name": "上坪段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0501",
+          "name": "燥樹排段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0502",
+          "name": "員崠子段軟橋小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0503",
+          "name": "員崠子段員崠子小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0504",
+          "name": "下公舘段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0505",
+          "name": "上公舘段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0506",
+          "name": "鷄油林段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0507",
+          "name": "竹東段竹東小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0508",
+          "name": "竹東段番社子小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0509",
+          "name": "荳子埔段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0510",
+          "name": "三重埔段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0511",
+          "name": "二重埔段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0512",
+          "name": "麻園肚段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0513",
+          "name": "頭重埔段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0514",
+          "name": "下員山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0515",
+          "name": "柯子湖段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0516",
+          "name": "東寧段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0517",
+          "name": "仁愛段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0518",
+          "name": "中山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0519",
+          "name": "中正段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0520",
+          "name": "資源段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0633",
+          "name": "竹美段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0634",
+          "name": "竹中段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0635",
+          "name": "富貴段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0636",
+          "name": "明星段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0637",
+          "name": "上員段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0638",
+          "name": "重光段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0639",
+          "name": "旭光段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0640",
+          "name": "志學段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0641",
+          "name": "四重段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0669",
+          "name": "大林段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0709",
+          "name": "下員段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0710",
+          "name": "中員段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0711",
+          "name": "陸豐段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0716",
+          "name": "九莊段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0717",
+          "name": "敦睦段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0718",
+          "name": "油車窩段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0719",
+          "name": "五豐段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0720",
+          "name": "金福段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0721",
+          "name": "國王段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0722",
+          "name": "放翁段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0737",
+          "name": "軟橋段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0738",
+          "name": "北興段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0739",
+          "name": "員崠段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0740",
+          "name": "上舘段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0741",
+          "name": "大鄉段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0742",
+          "name": "杞林段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0751",
+          "name": "指東段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0781",
+          "name": "台泥段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1001",
+          "name": "至善段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1007",
+          "name": "光武段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1024",
+          "name": "東河段",
+          "officeCode": "JC"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "關西鎮",
+      "sections": [
+        {
+          "id": "0200",
+          "name": "水坑段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0201",
+          "name": "茅子埔段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0202",
+          "name": "坪林段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0203",
+          "name": "上橫坑段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0204",
+          "name": "下橫坑段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0205",
+          "name": "下南片段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0206",
+          "name": "石岡子段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0207",
+          "name": "大旱坑段大旱坑小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0208",
+          "name": "大旱坑段大東坑小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0209",
+          "name": "大旱坑段小東坑小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0210",
+          "name": "大旱坑段小北坑小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0211",
+          "name": "大旱坑段南坑小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0212",
+          "name": "老焿寮段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0213",
+          "name": "燥坑段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0215",
+          "name": "上南片段南片小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0216",
+          "name": "上南片段渡船頭小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0217",
+          "name": "拱子溝段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0218",
+          "name": "牛欄河段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0219",
+          "name": "三屯段上三屯小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0220",
+          "name": "三屯段下三屯小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0221",
+          "name": "十寮段十寮小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0222",
+          "name": "十寮段四寮小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0223",
+          "name": "十寮段七寮小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0224",
+          "name": "十寮段八寮小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0225",
+          "name": "十寮段糞箕窩小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0226",
+          "name": "湳湖段湳湖小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0227",
+          "name": "湳湖段十股小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0228",
+          "name": "湳湖段柑子樹下小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0229",
+          "name": "湖肚段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0230",
+          "name": "十六張段十六張小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0231",
+          "name": "十六張段暗潭小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0232",
+          "name": "老社寮段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0233",
+          "name": "石門段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0234",
+          "name": "新城段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0235",
+          "name": "苧子園段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0236",
+          "name": "關西段關西小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0237",
+          "name": "關西段北門口小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0238",
+          "name": "店子岡段店子岡小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0239",
+          "name": "店子岡段崁下小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0240",
+          "name": "店子岡段深坑子小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0241",
+          "name": "馬武督段馬武督小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0242",
+          "name": "馬武督段六畜小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0243",
+          "name": "馬武督段赤柯山小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0244",
+          "name": "馬武督段大竹坑小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0245",
+          "name": "錦山段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0377",
+          "name": "店子岡段高橋坑小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0378",
+          "name": "六福段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0392",
+          "name": "關農段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0393",
+          "name": "東安段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0394",
+          "name": "光明段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0395",
+          "name": "明德段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0396",
+          "name": "中山段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0397",
+          "name": "西安段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0398",
+          "name": "正義段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0399",
+          "name": "北山段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0462",
+          "name": "仁安段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0463",
+          "name": "東豐段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0464",
+          "name": "東光段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0465",
+          "name": "石光段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0466",
+          "name": "大同壹段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0467",
+          "name": "大同貳段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0473",
+          "name": "高橋段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0474",
+          "name": "店岡段",
+          "officeCode": "JB"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "新埔鎮",
+      "sections": [
+        {
+          "id": "0246",
+          "name": "南打鐵坑段南打鐵坑小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0247",
+          "name": "南打鐵坑段新打坑小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0248",
+          "name": "內立段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0249",
+          "name": "石頭坑段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0250",
+          "name": "犁頭山段犁頭山小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0251",
+          "name": "犁頭山段土地公埔小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0252",
+          "name": "五分埔段五分埔小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0253",
+          "name": "五分埔段六股小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0254",
+          "name": "五分埔段水汴頭小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0255",
+          "name": "四座屋段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0256",
+          "name": "樟樹林段上樟樹林小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0257",
+          "name": "樟樹林段下樟樹林小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0258",
+          "name": "樟樹林段三角埔小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0259",
+          "name": "旱坑子段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0260",
+          "name": "田新段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0261",
+          "name": "枋寮段上枋寮小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0262",
+          "name": "枋寮段下枋寮小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0263",
+          "name": "枋寮段燒炭窩小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0265",
+          "name": "大平窩段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0266",
+          "name": "北打鐵坑段北打鐵坑小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0267",
+          "name": "北打鐵坑段大北坑小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0268",
+          "name": "汶水坑段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0269",
+          "name": "鹿鳴坑段鹿鳴坑小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0270",
+          "name": "鹿鳴坑段黃梨園小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0271",
+          "name": "照門段照鏡小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0272",
+          "name": "照門段石門小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0273",
+          "name": "大坪段大坪小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0274",
+          "name": "大坪段箭竹窩小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0275",
+          "name": "大坪段九芎湖小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0276",
+          "name": "大茅埔段大茅埔小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0277",
+          "name": "大茅埔段小茅埔小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0379",
+          "name": "義民段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0400",
+          "name": "內思段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0401",
+          "name": "正興段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0402",
+          "name": "集義段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0403",
+          "name": "成功段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0404",
+          "name": "和平段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0405",
+          "name": "福德段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0406",
+          "name": "泰陽段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0437",
+          "name": "仰德段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0438",
+          "name": "文山段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0439",
+          "name": "遠東段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0440",
+          "name": "水車頭段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0455",
+          "name": "寶鎮段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0456",
+          "name": "霄裡段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0457",
+          "name": "三聖段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0458",
+          "name": "巨埔段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0459",
+          "name": "廣興段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0460",
+          "name": "五埔段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0461",
+          "name": "雲埔段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0475",
+          "name": "上旱坑段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0476",
+          "name": "燒炭窩段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0477",
+          "name": "下寮段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0478",
+          "name": "下旱坑段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0479",
+          "name": "上寮段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0480",
+          "name": "南平段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0481",
+          "name": "箭竹窩段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0482",
+          "name": "北平段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0483",
+          "name": "太平段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0484",
+          "name": "黃梨園段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0485",
+          "name": "照鏡段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0486",
+          "name": "石門段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0487",
+          "name": "福田段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0488",
+          "name": "九芎湖段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0489",
+          "name": "鹿鳴坑段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0490",
+          "name": "照門段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0491",
+          "name": "新北段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0492",
+          "name": "清水段",
+          "officeCode": "JB"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "name": "竹北市",
+      "sections": [
+        {
+          "id": "0278",
+          "name": "豆子埔段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0279",
+          "name": "安溪寮段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0280",
+          "name": "犁頭山下段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0281",
+          "name": "十興段十興小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0282",
+          "name": "十興段界址小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0283",
+          "name": "東海窟段東海窟小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0284",
+          "name": "東海窟段旱坑子小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0285",
+          "name": "三崁店段三崁店小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0286",
+          "name": "三崁店段水坑口小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0287",
+          "name": "隘口段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0288",
+          "name": "芒頭埔段芒頭埔小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0289",
+          "name": "芒頭埔段麻園小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0290",
+          "name": "六家段六家小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0291",
+          "name": "六家段番子寮小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0292",
+          "name": "鹿場段鹿場小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0294",
+          "name": "斗崙段頂斗崙小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0295",
+          "name": "斗崙段中斗崙小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0296",
+          "name": "斗崙段下斗崙小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0297",
+          "name": "斗崙段泉州厝小段(舊)",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0298",
+          "name": "溪洲段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0299",
+          "name": "馬麟厝段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0300",
+          "name": "新社段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0301",
+          "name": "番子坡段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0302",
+          "name": "大眉段大眉小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0303",
+          "name": "溝貝段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0304",
+          "name": "麻園段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0306",
+          "name": "貓兒錠段拔子窟小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0307",
+          "name": "貓兒錠段後面小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0308",
+          "name": "白地粉段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0309",
+          "name": "新庄子段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0310",
+          "name": "舊港段漁寮小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0311",
+          "name": "舊港段新港小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0368",
+          "name": "竹北段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0369",
+          "name": "台元段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0370",
+          "name": "站前段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0371",
+          "name": "竹仁段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0372",
+          "name": "竹義段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0376",
+          "name": "貓兒錠段山腳小段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0384",
+          "name": "站後段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0385",
+          "name": "社北段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0386",
+          "name": "文化段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0387",
+          "name": "華興段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0388",
+          "name": "新國段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0389",
+          "name": "社南段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0407",
+          "name": "縣福段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0408",
+          "name": "縣華段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0409",
+          "name": "縣愛段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0418",
+          "name": "嘉興段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0419",
+          "name": "國道段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0420",
+          "name": "府前段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0421",
+          "name": "省道段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0422",
+          "name": "興崙段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0434",
+          "name": "翰林段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0435",
+          "name": "公園段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0436",
+          "name": "大學段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0441",
+          "name": "東平段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0442",
+          "name": "中興段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0443",
+          "name": "東興段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0444",
+          "name": "蓮華段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0445",
+          "name": "水瀧段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0446",
+          "name": "永興段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0447",
+          "name": "家興段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0448",
+          "name": "隘興段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0449",
+          "name": "世興段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0450",
+          "name": "華城段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0451",
+          "name": "泰和段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0452",
+          "name": "東華段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0453",
+          "name": "新溪段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0454",
+          "name": "豐田段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0468",
+          "name": "台科段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0469",
+          "name": "自強段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0470",
+          "name": "國義段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0471",
+          "name": "中正段",
+          "officeCode": "JB"
+        },
+        {
+          "id": "0472",
+          "name": "莊敬段",
+          "officeCode": "JB"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "name": "湖口鄉",
+      "sections": [
+        {
+          "id": "0313",
+          "name": "崩坡下段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0314",
+          "name": "北窩段北窩小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0315",
+          "name": "北窩段南窩小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0316",
+          "name": "長岡嶺段四湖尾小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0317",
+          "name": "長岡嶺段四腳亭小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0318",
+          "name": "長岡嶺段長安小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0319",
+          "name": "長岡嶺段嶺尾小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0320",
+          "name": "湖口段湖口小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0321",
+          "name": "湖口段埔心小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0322",
+          "name": "糞箕窩段糞箕窩小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0323",
+          "name": "糞箕窩段箕南窩小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0324",
+          "name": "羊喜窩段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0325",
+          "name": "上北勢段上北勢小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0326",
+          "name": "上北勢段中北勢小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0327",
+          "name": "上北勢段吳厝小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0328",
+          "name": "下北勢段下北勢小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0330",
+          "name": "下北勢段王爺壟小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0331",
+          "name": "和興段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0332",
+          "name": "德盛段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0333",
+          "name": "波羅汶段波羅汶小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0334",
+          "name": "波羅汶段南勢小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0335",
+          "name": "波羅汶段崩坡缺小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0336",
+          "name": "番子湖段上番子湖小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0337",
+          "name": "番子湖段中番子湖小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0338",
+          "name": "鳳山崎段鳳山崎小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0339",
+          "name": "鳳山崎段竹高屋小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0340",
+          "name": "鳳山崎段寶斗屋小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0341",
+          "name": "鳳山崎段望高樓小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0342",
+          "name": "坪頂埔段上坪頂埔小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0343",
+          "name": "坪頂埔段下坪頂埔小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0344",
+          "name": "建興段建興小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0345",
+          "name": "建興段鳳凰小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0362",
+          "name": "北湖段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0363",
+          "name": "西湖段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0364",
+          "name": "南湖段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0365",
+          "name": "中湖段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0366",
+          "name": "興湖段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0367",
+          "name": "東湖段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0373",
+          "name": "中興段新興小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0374",
+          "name": "中興段中興小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0375",
+          "name": "中興段復興小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0380",
+          "name": "長嶺段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0381",
+          "name": "湖新段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0382",
+          "name": "湖南段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0390",
+          "name": "興安段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0429",
+          "name": "新盛段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0430",
+          "name": "德興段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0431",
+          "name": "力行段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0432",
+          "name": "光華段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0433",
+          "name": "信勢段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0800",
+          "name": "成功段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0801",
+          "name": "汶山段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0802",
+          "name": "竹九段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0803",
+          "name": "勝利段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0804",
+          "name": "吉祥段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0805",
+          "name": "永安段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0806",
+          "name": "綠園段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0807",
+          "name": "長威段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0808",
+          "name": "中勢段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0809",
+          "name": "中美段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0810",
+          "name": "湖鏡段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0811",
+          "name": "三元段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0820",
+          "name": "波羅段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0821",
+          "name": "番湖段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0822",
+          "name": "畚箕段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0823",
+          "name": "電台段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0824",
+          "name": "八德段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0825",
+          "name": "祥湖段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0826",
+          "name": "祥喜段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0827",
+          "name": "北安段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0828",
+          "name": "南安段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0829",
+          "name": "鐵騎段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0834",
+          "name": "竹九二段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0836",
+          "name": "中義段",
+          "officeCode": "JD"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "name": "橫山鄉",
+      "sections": [
+        {
+          "id": "0521",
+          "name": "橫山段橫山小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0522",
+          "name": "橫山段蔗蔀小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0523",
+          "name": "頭分林段頭分林小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0524",
+          "name": "頭分林段粗坑小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0525",
+          "name": "田寮坑段田寮坑小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0526",
+          "name": "田寮坑段矺子小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0527",
+          "name": "濫子段尖筆窩小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0528",
+          "name": "濫子段薯園小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0529",
+          "name": "大山背段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0530",
+          "name": "油羅段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0531",
+          "name": "南河段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0532",
+          "name": "十分寮段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0533",
+          "name": "八十分段八十分小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0534",
+          "name": "八十分段馬福小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0535",
+          "name": "大平地段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0536",
+          "name": "沙坑段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0537",
+          "name": "大肚段大肚小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0538",
+          "name": "大肚段九讚頭小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0539",
+          "name": "大肚段香園小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0642",
+          "name": "橫榮段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0643",
+          "name": "橫華段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0644",
+          "name": "橫富段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0645",
+          "name": "橫貴段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0712",
+          "name": "內灣段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0713",
+          "name": "內豐段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0714",
+          "name": "石湖段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0715",
+          "name": "合興段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0723",
+          "name": "橫村段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0724",
+          "name": "華山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0725",
+          "name": "新庄段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0726",
+          "name": "田洋段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0735",
+          "name": "田寮段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0736",
+          "name": "矺子段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0775",
+          "name": "下大窩段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0776",
+          "name": "新十分寮段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0777",
+          "name": "九讚頭段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0778",
+          "name": "沙坑壹段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0779",
+          "name": "沙坑貳段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0783",
+          "name": "沙坑叁段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0784",
+          "name": "八十分段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0785",
+          "name": "新頭分林段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0786",
+          "name": "豐鄉段",
+          "officeCode": "JC"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "name": "新豐鄉",
+      "sections": [
+        {
+          "id": "0347",
+          "name": "新豐段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0348",
+          "name": "福興段員山子小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0349",
+          "name": "福興段後湖子小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0350",
+          "name": "福興段十一股小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0351",
+          "name": "青埔子段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0352",
+          "name": "後湖段埔頂小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0353",
+          "name": "後湖段埔和小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0354",
+          "name": "後湖段坡子頭小段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0355",
+          "name": "崁頭段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0356",
+          "name": "中崙段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0357",
+          "name": "新庄子段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0358",
+          "name": "員山段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0359",
+          "name": "坑子口段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0360",
+          "name": "大眉段松柏林小段(舊)",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0383",
+          "name": "瑞興段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0391",
+          "name": "紅毛段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0410",
+          "name": "文昌段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0411",
+          "name": "榮豐段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0412",
+          "name": "錦安段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0413",
+          "name": "泰安段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0414",
+          "name": "泰豐段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0415",
+          "name": "明新段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0416",
+          "name": "坪頂段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0417",
+          "name": "福陽段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0423",
+          "name": "忠信段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0424",
+          "name": "榮華段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0425",
+          "name": "大埔段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0426",
+          "name": "重興段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0427",
+          "name": "振興段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0428",
+          "name": "永寧段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0812",
+          "name": "福龍段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0813",
+          "name": "豐福段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0814",
+          "name": "池和段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0815",
+          "name": "濱海段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0816",
+          "name": "鳳坑段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0817",
+          "name": "上坑段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0818",
+          "name": "松柏段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0819",
+          "name": "員興段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0830",
+          "name": "瑞光段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0831",
+          "name": "松柏二段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0832",
+          "name": "員興二段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0833",
+          "name": "重興二段",
+          "officeCode": "JD"
+        },
+        {
+          "id": "0835",
+          "name": "埔和段",
+          "officeCode": "JD"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "芎林鄉",
+      "sections": [
+        {
+          "id": "0540",
+          "name": "鹿寮坑段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0541",
+          "name": "山猪湖段山猪湖小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0542",
+          "name": "山猪湖段秀湖小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0543",
+          "name": "王爺坑段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0544",
+          "name": "石壁潭段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0545",
+          "name": "倒別牛段倒別牛小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0546",
+          "name": "倒別牛段五股林小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0547",
+          "name": "倒別牛段燥坑小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0548",
+          "name": "中坑段中坑小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0549",
+          "name": "中坑段赤柯寮小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0550",
+          "name": "水坑段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0551",
+          "name": "芎林段芎林小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0552",
+          "name": "芎林段高梘頭小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0553",
+          "name": "柯子林段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0554",
+          "name": "上山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0555",
+          "name": "崁下段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0556",
+          "name": "下山段下山小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0557",
+          "name": "下山段五座屋小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0646",
+          "name": "金獅段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0647",
+          "name": "綠獅段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0648",
+          "name": "富林段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0649",
+          "name": "廣福段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0650",
+          "name": "文昌段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0651",
+          "name": "大華段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0652",
+          "name": "新鳳段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0653",
+          "name": "竹林段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0654",
+          "name": "鳳林段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0782",
+          "name": "上德段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0787",
+          "name": "水坑壹段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0788",
+          "name": "水坑貳段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0789",
+          "name": "上山壹段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0790",
+          "name": "上山貳段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0791",
+          "name": "中坑段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0792",
+          "name": "赤柯寮段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0793",
+          "name": "新別段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0794",
+          "name": "石潭段",
+          "officeCode": "JC"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "寶山鄉",
+      "sections": [
+        {
+          "id": "0558",
+          "name": "雙溪段雙溪小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0559",
+          "name": "雙溪段大崎小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0560",
+          "name": "雙溪段水尾溝小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0561",
+          "name": "雞油凸段雞油凸小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0562",
+          "name": "雞油凸段三叉凸小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0563",
+          "name": "雞油凸段八分寮小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0564",
+          "name": "寶山段寶山小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0565",
+          "name": "寶山段沙湖壢小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0566",
+          "name": "寶斗仁段寶斗仁小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0567",
+          "name": "寶斗仁段深井小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0568",
+          "name": "寶斗仁段崎林小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0569",
+          "name": "新城段新城小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0570",
+          "name": "新城段柑子崎小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0571",
+          "name": "大壢段上大壢小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0572",
+          "name": "大壢段下大壢小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0632",
+          "name": "科管段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0661",
+          "name": "寶香段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0662",
+          "name": "雙林段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0663",
+          "name": "明湖段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0664",
+          "name": "雙高段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0665",
+          "name": "雙園段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0666",
+          "name": "寶中段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0667",
+          "name": "雙峰段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0698",
+          "name": "雙龍段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0699",
+          "name": "園區段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0700",
+          "name": "大雅段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0701",
+          "name": "二坪段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0702",
+          "name": "洽水段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0703",
+          "name": "華安段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0704",
+          "name": "枋子坑段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0705",
+          "name": "莒光段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0706",
+          "name": "楓橋段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0707",
+          "name": "寶東段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0708",
+          "name": "龍居段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1008",
+          "name": "寶斗段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1009",
+          "name": "深井段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1010",
+          "name": "新城段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1011",
+          "name": "崎林段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1013",
+          "name": "三叉凸段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1014",
+          "name": "柑仔崎段",
+          "officeCode": "JC"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "北埔鄉",
+      "sections": [
+        {
+          "id": "0573",
+          "name": "北埔段北埔小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0574",
+          "name": "北埔段埔尾小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0575",
+          "name": "水磜子段水磜子小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0576",
+          "name": "水磜子段面盆寮小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0577",
+          "name": "水磜子段麻布樹排小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0578",
+          "name": "南埔段南埔小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0579",
+          "name": "南埔段番婆坑小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0580",
+          "name": "南埔段大分林小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0581",
+          "name": "南埔段九分子小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0582",
+          "name": "小分林段小分林小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0583",
+          "name": "小分林段二寮小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0584",
+          "name": "大湖段上大湖小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0585",
+          "name": "大湖段下大湖小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0586",
+          "name": "大湖段尾隘子小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0587",
+          "name": "南坑段大南坑小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0588",
+          "name": "南坑段小南坑小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0589",
+          "name": "大坪段內大坪小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0590",
+          "name": "大坪段外大坪小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0655",
+          "name": "公園段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0656",
+          "name": "鄉所段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0657",
+          "name": "埔興段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0658",
+          "name": "埔中段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0743",
+          "name": "埔尾段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0744",
+          "name": "南昌段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0745",
+          "name": "福林段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0746",
+          "name": "庄口段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0747",
+          "name": "溝背段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0748",
+          "name": "環湖段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0750",
+          "name": "坪尾段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0770",
+          "name": "湖尾段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0771",
+          "name": "湖東段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0772",
+          "name": "湖中段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0773",
+          "name": "湖西段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0774",
+          "name": "神木段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0780",
+          "name": "五指山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1015",
+          "name": "小南坑段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1019",
+          "name": "番婆坑段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1020",
+          "name": "大南坑段",
+          "officeCode": "JC"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "峨眉鄉",
+      "sections": [
+        {
+          "id": "0591",
+          "name": "峨眉段峨眉小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0592",
+          "name": "峨眉段河背小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0593",
+          "name": "中興段中興小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0594",
+          "name": "中興段四分子小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0595",
+          "name": "石井段石井小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0596",
+          "name": "石井段梯子桄小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0597",
+          "name": "石硬子段石硬子小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0598",
+          "name": "石硬子段社寮坑小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0599",
+          "name": "藤坪段藤坪小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0600",
+          "name": "藤坪段六寮小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0601",
+          "name": "富興段富興小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0602",
+          "name": "富興段水流東小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0603",
+          "name": "富興段西河排小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0604",
+          "name": "十二寮段十二寮小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0605",
+          "name": "十二寮段十寮坑小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0606",
+          "name": "赤柯坪段赤柯坪小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0607",
+          "name": "赤柯坪段赤柯山小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0608",
+          "name": "赤柯坪段十四寮小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0609",
+          "name": "赤柯坪段十五寮小段(舊)",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0659",
+          "name": "興眉段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0749",
+          "name": "星尾段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0795",
+          "name": "三峰段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0796",
+          "name": "富農段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0797",
+          "name": "水流東段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0798",
+          "name": "石井段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0799",
+          "name": "富興段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1000",
+          "name": "湖光段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1002",
+          "name": "中盛段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1003",
+          "name": "峨眉段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1004",
+          "name": "十二寮段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1005",
+          "name": "赤柯坪段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1006",
+          "name": "赤柯山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1016",
+          "name": "湖光二段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1021",
+          "name": "河背段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1022",
+          "name": "水濂洞段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1025",
+          "name": "石硬子段",
+          "officeCode": "JC"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "尖石鄉",
+      "sections": [
+        {
+          "id": "0610",
+          "name": "嘉樂段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0611",
+          "name": "義興段義興小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0612",
+          "name": "義興段北角小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0613",
+          "name": "梅花段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0614",
+          "name": "柿山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0615",
+          "name": "梅林段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0616",
+          "name": "錦屏段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0617",
+          "name": "那羅段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0618",
+          "name": "新樂段水田小段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0619",
+          "name": "煤源段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0620",
+          "name": "大平段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0621",
+          "name": "石磊段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0622",
+          "name": "斯馬段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0623",
+          "name": "秀巒段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0624",
+          "name": "玉峰段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0625",
+          "name": "新光段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0626",
+          "name": "田埔段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0668",
+          "name": "石安段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0670",
+          "name": "八五山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0671",
+          "name": "李棟山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0672",
+          "name": "宇老段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0673",
+          "name": "上錦屏段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0674",
+          "name": "泉源段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0677",
+          "name": "泰崗段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0678",
+          "name": "大霸段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0679",
+          "name": "尖山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0680",
+          "name": "白石段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0682",
+          "name": "鎮西堡段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0689",
+          "name": "鴛鴦湖段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0690",
+          "name": "馬腦段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0691",
+          "name": "石和段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0692",
+          "name": "基那吉段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0693",
+          "name": "布奴加里段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0694",
+          "name": "栗園段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0695",
+          "name": "泰源段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0696",
+          "name": "桃石段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0697",
+          "name": "馬洋山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0727",
+          "name": "低陸段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0728",
+          "name": "高臺段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0729",
+          "name": "下太平段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0730",
+          "name": "馬美段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0731",
+          "name": "石達麻段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0732",
+          "name": "延老段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0733",
+          "name": "錦路段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0734",
+          "name": "西丘斯段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0752",
+          "name": "梅岡段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0753",
+          "name": "屏南段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0754",
+          "name": "道下段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0755",
+          "name": "樂屏段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0756",
+          "name": "溪源段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0757",
+          "name": "鳥嘴段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1012",
+          "name": "新柿山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1017",
+          "name": "向陽段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1018",
+          "name": "控溪段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1023",
+          "name": "嘉興段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1026",
+          "name": "梅達拜段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "1027",
+          "name": "小錦屏段",
+          "officeCode": "JC"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "name": "五峰鄉",
+      "sections": [
+        {
+          "id": "0627",
+          "name": "花園段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0628",
+          "name": "桃山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0629",
+          "name": "竹林段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0630",
+          "name": "石鹿段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0631",
+          "name": "大隘段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0660",
+          "name": "雪霸段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0675",
+          "name": "羅山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0676",
+          "name": "羅竹段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0683",
+          "name": "青山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0684",
+          "name": "雲山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0685",
+          "name": "腦寮段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0686",
+          "name": "檜山段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0687",
+          "name": "白蘭段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0688",
+          "name": "喜翁段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0758",
+          "name": "鵝公髻段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0759",
+          "name": "桃隧段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0760",
+          "name": "土場段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0761",
+          "name": "大鹿段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0762",
+          "name": "野馬敢段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0763",
+          "name": "天頓段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0764",
+          "name": "霞喀羅段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0765",
+          "name": "清石段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0766",
+          "name": "麥巴來段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0767",
+          "name": "忠興段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0768",
+          "name": "南口段",
+          "officeCode": "JC"
+        },
+        {
+          "id": "0769",
+          "name": "園東段",
+          "officeCode": "JC"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>廠(場)區周圍二公里範圍內之相關位置圖產生器</title>
+  <link rel="stylesheet" href="css/leaflet.css?v=1.9.4">
+  <link rel="stylesheet" href="css/app.css?v=1.5">
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="page-header">
+      <div class="header-main">
+        <h1>廠(場)區周圍二公里範圍內之相關位置圖產生器</h1>
+        <p class="subtitle">本工具需連網並透過同源座標代理（<code>api.php</code>）查詢地籍座標與圖資 — 輸入縣市、鄉鎮市區、地段與地號，自動產出 2 公里位置圖（<span id="subtitleCanvasSize">2800 × 2800</span>）與基地放大圖（2400 × 2550）</p>
+      </div>
+      <div class="version-badge" aria-label="版本與日期">v1.5（2026-12-31）</div>
+    </header>
+
+    <main>
+      <section class="panel form-panel" aria-label="查詢條件">
+        <form id="queryForm" class="form-grid" novalidate>
+          <div class="field-item">
+            <label for="citySelect">縣市</label>
+            <select id="citySelect" name="city" required></select>
+          </div>
+
+          <div class="field-item">
+            <label for="townSelect">鄉鎮市區</label>
+            <select id="townSelect" name="town" required></select>
+          </div>
+
+          <div class="field-item">
+            <label for="sectionSelect">地段</label>
+            <select id="sectionSelect" name="section" required></select>
+          </div>
+
+          <div class="field-item">
+            <label for="industrySelect">業別</label>
+            <select id="industrySelect" name="industry">
+              <option value="處理業">處理業</option>
+              <option value="清除機構">清除機構</option>
+              <option value="回收業">回收業</option>
+              <option value="">（無）</option>
+            </select>
+          </div>
+
+          <div class="field-item field-item-landno">
+            <label for="landNoInput">地號</label>
+            <textarea
+              id="landNoInput"
+              name="landNo"
+              rows="2"
+              placeholder="例：669 或 669-0（可直接貼上多筆，支援逗號、頓號、空白、分號或換行分隔，亦支援「669之1」或「範例段669地號」）"
+              required
+            ></textarea>
+          </div>
+
+          <div class="field-actions">
+            <button type="button" id="openMapBtn" class="btn-tool">在地圖上查看</button>
+            <button type="button" id="generateBtn" class="btn-primary">產生圖面</button>
+          </div>
+        </form>
+
+        <div class="output-options" role="group" aria-label="輸出圖面設定">
+          <div class="output-options-row">
+            <span class="output-group-title">輸出圖面：</span>
+            <span id="detailPausedNote" class="output-paused-note hidden">（基地放大圖暫停提供：待接上地籍界線後再開放）</span>
+            <div class="output-checkboxes">
+              <label class="output-option">
+                <input type="checkbox" id="optOverview2km" checked>
+                <span>2 公里位置圖</span>
+              </label>
+              <label class="output-option">
+                <input type="checkbox" id="optRecyclers">
+                <span>2 公里鄰近回收場圖</span>
+              </label>
+              <label class="output-option">
+                <input type="checkbox" id="optDetail3Road" data-scale="3" data-layer="EMAP">
+                <span>基地放大 3 倍 － 道路圖</span>
+              </label>
+              <label class="output-option">
+                <input type="checkbox" id="optDetail3Satellite" data-scale="3" data-layer="PHOTO2">
+                <span>基地放大 3 倍 － 衛星航照圖</span>
+              </label>
+              <label class="output-option">
+                <input type="checkbox" id="optDetail5Road" data-scale="5" data-layer="EMAP">
+                <span>基地放大 5 倍 － 道路圖</span>
+              </label>
+              <label class="output-option">
+                <input type="checkbox" id="optDetail5Satellite" data-scale="5" data-layer="PHOTO2">
+                <span>基地放大 5 倍 － 衛星航照圖</span>
+              </label>
+            </div>
+          </div>
+          <div id="recyclerPanel" class="recycler-panel hidden">
+            <div class="recycler-source" role="group" aria-label="名單來源">
+              <span class="output-group-title">名單來源：</span>
+              <label class="output-option">
+                <input type="radio" id="recyclerSourceAuto" name="recyclerSource" value="auto" checked>
+                <span>資源循環署回收業登記（即時查詢）</span>
+              </label>
+              <label class="output-option">
+                <input type="radio" id="recyclerSourceManual" name="recyclerSource" value="manual">
+                <span>自行貼上名單</span>
+              </label>
+            </div>
+
+            <div id="registryPanel">
+              <div class="recycler-meta">
+                <div class="field-item">
+                  <label for="registryItemSelect">回收項目</label>
+                  <select id="registryItemSelect"></select>
+                </div>
+                <div class="field-item">
+                  <label for="registryCitySelect">加查鄰近縣市</label>
+                  <select id="registryCitySelect"><option value="">不加查</option></select>
+                </div>
+                <button type="button" id="registryQueryBtn" class="btn-tool">查詢名單</button>
+              </div>
+              <label class="output-option">
+                <input type="checkbox" id="registryShowDate" checked>
+                <span>在圖面和正文列出查詢日期</span>
+              </label>
+              <p id="registryStatus" class="recycler-hint" role="status">先填好上方的縣市、地段與地號，再按「查詢名單」。場址靠近縣市界時，請加查鄰近縣市。</p>
+              <div id="registryResult" class="hidden">
+                <div class="registry-filter">
+                  <input type="search" id="registrySearch" placeholder="搜尋業者名稱、地址或登記證號" aria-label="搜尋業者">
+                  <label class="output-option">
+                    <input type="checkbox" id="registryShowFar">
+                    <span>也顯示 2 公里外的業者</span>
+                  </label>
+                </div>
+                <div class="table-scroll registry-table-wrap">
+                  <table class="info-table registry-table">
+                    <thead><tr><th>列入</th><th>業者</th><th>登記地址</th><th>距離</th></tr></thead>
+                    <tbody id="registryBody"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <div id="manualPanel" class="hidden">
+              <div class="recycler-meta">
+                <div class="field-item">
+                  <label for="recyclerItemInput">回收項目</label>
+                  <input type="text" id="recyclerItemInput" maxlength="20" value="廢機動車輛">
+                </div>
+                <div class="field-item">
+                  <label for="recyclerSourceInput">官方名單來源</label>
+                  <input type="text" id="recyclerSourceInput" maxlength="30" placeholder="例：桃園市政府環境管理處">
+                </div>
+                <div class="field-item">
+                  <label for="recyclerVersionInput">名單版本（可不填）</label>
+                  <input type="text" id="recyclerVersionInput" maxlength="20" placeholder="例：115年12月版">
+                </div>
+              </div>
+              <div class="field-item recycler-list-field">
+                <label for="recyclerListInput">業者清單（每行一家）</label>
+                <textarea id="recyclerListInput" rows="6" placeholder="名稱, 緯度, 經度&#10;或：名稱 後面貼上 Google 地圖的地點網址"></textarea>
+                <p class="recycler-hint">依官方名單填寫，不含本場址。系統會算距離、由近到遠編號，超過 2 公里的不列入。</p>
+              </div>
+            </div>
+          </div>
+          <div class="field-item output-format-field">
+            <label for="outputFormatSelect">輸出格式：</label>
+            <select id="outputFormatSelect" name="outputFormat">
+              <option value="png" selected>PNG</option>
+              <option value="jpg">JPG</option>
+            </select>
+          </div>
+          <div class="site-label-row" role="group" aria-label="地點標示與案件名稱">
+            <label class="output-option">
+              <input type="checkbox" id="optOverviewCadastral" checked>
+              <span>2 公里圖繪製地籍範圍及地號</span>
+            </label>
+            <span class="output-group-title">地點標示：</span>
+            <div class="site-label-radios">
+              <label class="output-option">
+                <input type="radio" id="siteLabelModeDefault" name="siteLabelMode" value="default" checked>
+                <span>僅標「廠址」</span>
+              </label>
+              <label class="output-option">
+                <input type="radio" id="siteLabelModeCase" name="siteLabelMode" value="caseName">
+                <span>加上案件名稱</span>
+              </label>
+            </div>
+            <div class="field-item site-case-field">
+              <label for="caseNameInput">案件名稱</label>
+              <input type="text" id="caseNameInput" name="caseName" maxlength="40" placeholder="例：鴻昌環保處理廠" disabled>
+            </div>
+          </div>
+        </div>
+
+        <div class="meta-hint">
+          <span id="snapshotInfo">段碼快照載入中…</span>
+        </div>
+
+        <div id="statusBox" class="status-box hidden" role="alert" aria-live="polite"></div>
+      </section>
+
+      <section id="liveMapSection" class="panel hidden" aria-label="可縮放地圖">
+        <div class="livemap-head">
+          <h2>可縮放地圖</h2>
+          <button type="button" id="captureBtn" class="btn-secondary">擷取目前畫面</button>
+        </div>
+        <div class="livemap-tools">
+          <label class="output-option"><input type="radio" id="mapLayerRoad" name="mapLayer" value="EMAP" checked><span>道路圖</span></label>
+          <label class="output-option"><input type="radio" id="mapLayerSat" name="mapLayer" value="PHOTO2"><span>衛星圖</span></label>
+          <label class="output-option"><input type="checkbox" id="mapShowSite" checked><span>標示基地範圍</span></label>
+          <button type="button" id="mapHomeBtn" class="btn-mini">回到基地</button>
+        </div>
+        <p id="mapStatus" class="recycler-hint" role="status"></p>
+        <div id="liveMap" class="livemap"></div>
+        <p class="recycler-hint">拖曳可移動，滾輪、雙指或 ＋／－ 可縮放。擷取的圖和地圖框同範圍，會加上圖名、比例尺和指北針，格式依上方「輸出格式」。</p>
+      </section>
+
+      <section id="landInfoSection" class="panel hidden" aria-label="地籍查詢結果">
+        <h2>地籍資料與定位摘要</h2>
+        <div class="table-scroll">
+          <table class="info-table">
+            <thead>
+              <tr>
+                <th>輸入地號</th>
+                <th>正規化 8 碼</th>
+                <th>經度 (cx)</th>
+                <th>緯度 (cy)</th>
+                <th>面積 (㎡)</th>
+                <th>使用分區</th>
+                <th>使用地類別</th>
+                <th>地目</th>
+              </tr>
+            </thead>
+            <tbody id="landInfoBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="recyclerResult" class="panel hidden" aria-label="鄰近回收場標示結果">
+        <h2>鄰近回收場標示結果</h2>
+        <div class="table-scroll">
+          <table class="info-table">
+            <thead>
+              <tr><th>編號</th><th>名稱</th><th>圖上距離</th><th>計算值（公尺）</th></tr>
+            </thead>
+            <tbody id="recyclerResultBody"></tbody>
+          </table>
+        </div>
+        <p id="recyclerNotes" class="recycler-notes"></p>
+        <label class="output-option recycler-confirm">
+          <input type="checkbox" id="recyclerConfirm">
+          <span>名單已查完，同類業者都已定位或確認不在 2 公里內（勾選後正文寫成 2 公里內總家數）</span>
+        </label>
+        <p id="recyclerConfirmHint" class="recycler-notes"></p>
+        <div class="recycler-statement">
+          <textarea id="recyclerStatement" rows="2" readonly aria-label="計畫書正文句"></textarea>
+          <button type="button" id="recyclerCopyBtn" class="btn-mini">複製正文句</button>
+        </div>
+      </section>
+
+      <section id="previewSection" class="panel hidden" aria-label="圖面預覽">
+        <div class="preview-header">
+          <div>
+            <h2>圖面預覽（<span id="previewCanvasSize">2800 × 2800</span> px）</h2>
+            <p id="fileNameHint" class="file-hint"></p>
+          </div>
+          <a id="downloadLink" class="btn-secondary" href="#" download="">下載圖檔</a>
+        </div>
+        <div id="generatedFilesPanel" class="generated-files hidden" aria-label="已產生檔案清單">
+          <h3>已產生檔案清單</h3>
+          <ul id="generatedFilesList" class="generated-files-list"></ul>
+        </div>
+        <div class="preview-frame">
+          <img id="previewImage" alt="廠(場)區周圍二公里範圍內之相關位置圖與基地放大圖">
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/recyclers.js?v=1.5"></script>
+  <script src="js/registry.js?v=1.5"></script>
+  <script src="js/vendor/leaflet.js?v=1.9.4"></script>
+  <script src="js/livemap.js?v=1.5"></script>
+  <script src="js/render.js?v=1.5"></script>
+  <script src="js/app.js?v=1.5"></script>
+  <script>
+    (function () {
+      if (window.MapRenderer && typeof window.MapRenderer.getLayoutPreset === 'function') {
+        var preset = window.MapRenderer.getLayoutPreset();
+        var sizeText = preset.canvasWidth + ' × ' + preset.canvasHeight;
+        var subEl = document.getElementById('subtitleCanvasSize');
+        var prevEl = document.getElementById('previewCanvasSize');
+        if (subEl) subEl.textContent = sizeText;
+        if (prevEl) prevEl.textContent = sizeText;
+      }
+    })();
+  </script>
+</body>
+</html>
