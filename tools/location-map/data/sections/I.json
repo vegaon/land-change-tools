@@ -1,0 +1,868 @@
+{
+  "city": "I",
+  "cityName": "嘉義市",
+  "generated": "2026-11-21",
+  "towns": [
+    {
+      "id": "01",
+      "name": "嘉義市",
+      "sections": [
+        {
+          "id": "0001",
+          "name": "東門段一小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0002",
+          "name": "東門段二小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0003",
+          "name": "東門段三小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0004",
+          "name": "東門段四小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0005",
+          "name": "東門段五小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0006",
+          "name": "東門段六小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0007",
+          "name": "東門段七小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0008",
+          "name": "東門段八小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0009",
+          "name": "中山段一小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0010",
+          "name": "中山段二小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0011",
+          "name": "中山段三小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0012",
+          "name": "中山段四小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0013",
+          "name": "中山段五小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0014",
+          "name": "中山段六小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0015",
+          "name": "中山段七小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0016",
+          "name": "太平段(舊)",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0017",
+          "name": "山下段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0018",
+          "name": "台斗坑段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0019",
+          "name": "盧厝段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0020",
+          "name": "後湖段(舊)",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0021",
+          "name": "紅毛埤段(舊)",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0022",
+          "name": "彌陀段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0023",
+          "name": "長竹段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0024",
+          "name": "東川段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0025",
+          "name": "短竹段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0026",
+          "name": "山子頂段(舊)",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0027",
+          "name": "西門段一小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0028",
+          "name": "西門段二小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0029",
+          "name": "西門段三小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0030",
+          "name": "西門段四小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0031",
+          "name": "西門段五小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0032",
+          "name": "西門段六小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0033",
+          "name": "西門段七小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0034",
+          "name": "西門段八小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0035",
+          "name": "西門段九小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0036",
+          "name": "榮段一小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0037",
+          "name": "榮段二小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0038",
+          "name": "榮段三小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0039",
+          "name": "榮段四小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0040",
+          "name": "榮段五小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0041",
+          "name": "榮段六小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0042",
+          "name": "榮段七小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0043",
+          "name": "新富段一小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0044",
+          "name": "新富段二小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0045",
+          "name": "新富段三小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0046",
+          "name": "新富段四小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0047",
+          "name": "新富段五小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0048",
+          "name": "新富段六小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0049",
+          "name": "新富段七小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0050",
+          "name": "新富段八小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0051",
+          "name": "末廣段一小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0052",
+          "name": "末廣段二小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0053",
+          "name": "末廣段三小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0054",
+          "name": "末廣段四小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0055",
+          "name": "末廣段五小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0056",
+          "name": "車店段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0057",
+          "name": "車店段車店小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0058",
+          "name": "大溪厝段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0059",
+          "name": "黑金段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0060",
+          "name": "白川段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0061",
+          "name": "港子坪段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0062",
+          "name": "柴頭港段(舊)",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0063",
+          "name": "劉厝段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0064",
+          "name": "劉厝段劉厝小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0065",
+          "name": "南門段一小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0066",
+          "name": "南門段二小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0067",
+          "name": "南門段三小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0068",
+          "name": "南門段四小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0069",
+          "name": "南門段五小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0070",
+          "name": "南門段六小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0071",
+          "name": "南門段七小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0072",
+          "name": "民族段一小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0073",
+          "name": "民族段二小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0074",
+          "name": "民族段三小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0075",
+          "name": "民族段四小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0076",
+          "name": "民族段五小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0077",
+          "name": "民族段六小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0078",
+          "name": "元段一小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0079",
+          "name": "元段二小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0080",
+          "name": "元段三小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0081",
+          "name": "元段四小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0082",
+          "name": "元段五小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0083",
+          "name": "元段六小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0084",
+          "name": "元段七小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0085",
+          "name": "堀川段(舊)",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0086",
+          "name": "玉川段(舊)",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0087",
+          "name": "下路頭段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0088",
+          "name": "湖子內段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0089",
+          "name": "湖子內段湖內小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0090",
+          "name": "北門段一小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0091",
+          "name": "北門段二小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0092",
+          "name": "北門段三小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0093",
+          "name": "北門段四小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0094",
+          "name": "北門段五小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0095",
+          "name": "北門段六小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0096",
+          "name": "北門段七小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0097",
+          "name": "檜段一小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0098",
+          "name": "檜段二小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0099",
+          "name": "檜段三小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0100",
+          "name": "檜段四小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0101",
+          "name": "檜段五小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0102",
+          "name": "檜段六小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0103",
+          "name": "檜段七小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0104",
+          "name": "竹子脚段(舊)",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0105",
+          "name": "埤子頭段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0106",
+          "name": "埤子頭段新厝小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0107",
+          "name": "竹圍子段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0108",
+          "name": "北社尾段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0109",
+          "name": "北社尾段保安小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0110",
+          "name": "興村段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0111",
+          "name": "軍輝段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0112",
+          "name": "崎頂段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0113",
+          "name": "後庄段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0114",
+          "name": "頂庄段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0115",
+          "name": "中庄段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0116",
+          "name": "荖藤段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0117",
+          "name": "同興段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0118",
+          "name": "遠東段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0119",
+          "name": "湖東段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0120",
+          "name": "湖內段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0121",
+          "name": "新厝段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0122",
+          "name": "北園段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0123",
+          "name": "北湖段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0124",
+          "name": "港子坪段港坪小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0125",
+          "name": "竹圍子段一小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0126",
+          "name": "竹圍子段二小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0127",
+          "name": "竹圍子段三小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0128",
+          "name": "竹圍子段中興小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0129",
+          "name": "竹圍子段友愛小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0130",
+          "name": "鳥岫段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0131",
+          "name": "竹村段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0132",
+          "name": "下埤段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0133",
+          "name": "大溪段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0134",
+          "name": "溪厝段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0135",
+          "name": "溪東段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0136",
+          "name": "育人段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0137",
+          "name": "何庄段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0138",
+          "name": "頭港段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0139",
+          "name": "盧東段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0140",
+          "name": "仁義段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0141",
+          "name": "蘭潭段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0142",
+          "name": "鹿寮段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0143",
+          "name": "八掌段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0144",
+          "name": "陳厝段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0145",
+          "name": "劉厝段玉山小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0146",
+          "name": "彌陀段日新小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0147",
+          "name": "興村段興村小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0148",
+          "name": "湖子內段興安小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0149",
+          "name": "湖子內段新民小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0150",
+          "name": "湖子內段湖美小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0151",
+          "name": "竹村段貨轉小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0152",
+          "name": "新太平段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0153",
+          "name": "雲檜段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0154",
+          "name": "宣信段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0155",
+          "name": "南田段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0156",
+          "name": "導明段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0157",
+          "name": "崇文段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0158",
+          "name": "永安段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0159",
+          "name": "培元段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0160",
+          "name": "垂楊段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0161",
+          "name": "新白川段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0162",
+          "name": "東門段建國小段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0163",
+          "name": "新興段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0164",
+          "name": "興業段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0165",
+          "name": "草地尾段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0166",
+          "name": "芳安段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0167",
+          "name": "安寮段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0168",
+          "name": "頂寮段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0169",
+          "name": "大業段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0170",
+          "name": "頂安段",
+          "officeCode": "IA"
+        },
+        {
+          "id": "0171",
+          "name": "立仁段",
+          "officeCode": "IA"
+        }
+      ]
+    }
+  ]
+}

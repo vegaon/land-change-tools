@@ -1,0 +1,3124 @@
+{
+  "city": "A",
+  "cityName": "臺北市",
+  "generated": "2026-11-21",
+  "towns": [
+    {
+      "id": "01",
+      "name": "松山區",
+      "sections": [
+        {
+          "id": "0600",
+          "name": "西松段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0601",
+          "name": "西松段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0602",
+          "name": "美仁段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0603",
+          "name": "美仁段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0604",
+          "name": "寶清段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0605",
+          "name": "寶清段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0606",
+          "name": "寶清段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0607",
+          "name": "寶清段四小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0608",
+          "name": "寶清段五小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0609",
+          "name": "延吉段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0611",
+          "name": "延吉段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0613",
+          "name": "延壽段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0614",
+          "name": "敦化段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0615",
+          "name": "敦化段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0616",
+          "name": "敦化段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0620",
+          "name": "濱江段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0621",
+          "name": "濱江段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0623",
+          "name": "濱江段四小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0655",
+          "name": "民生段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0690",
+          "name": "興雅段(舊)",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0691",
+          "name": "三張犁段(舊)",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0692",
+          "name": "松山段(舊)",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0693",
+          "name": "中崙段(舊)",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0694",
+          "name": "舊里族段(舊)",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0695",
+          "name": "上塔悠段(舊)",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0696",
+          "name": "頂東勢段(舊)",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0697",
+          "name": "五分埔段(舊)",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0698",
+          "name": "中坡段(舊)",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0704",
+          "name": "西松段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0705",
+          "name": "敦化段四小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0706",
+          "name": "敦化段五小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0711",
+          "name": "寶清段六小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0712",
+          "name": "寶清段七小段",
+          "officeCode": "AD"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "大安區",
+      "sections": [
+        {
+          "id": "0021",
+          "name": "龍泉段一小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0022",
+          "name": "龍泉段二小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0023",
+          "name": "龍泉段三小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0200",
+          "name": "金華段一小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0201",
+          "name": "金華段二小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0202",
+          "name": "金華段三小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0203",
+          "name": "金華段四小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0207",
+          "name": "瑞安段一小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0208",
+          "name": "瑞安段二小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0209",
+          "name": "瑞安段三小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0210",
+          "name": "瑞安段四小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0211",
+          "name": "通化段一小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0212",
+          "name": "通化段二小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0213",
+          "name": "通化段三小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0214",
+          "name": "通化段四小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0215",
+          "name": "通化段五小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0216",
+          "name": "通化段六小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0217",
+          "name": "仁愛段一小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0218",
+          "name": "仁愛段二小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0219",
+          "name": "仁愛段三小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0220",
+          "name": "仁愛段四小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0221",
+          "name": "學府段一小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0222",
+          "name": "學府段二小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0223",
+          "name": "學府段三小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0224",
+          "name": "學府段四小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0225",
+          "name": "復興段一小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0226",
+          "name": "復興段二小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0227",
+          "name": "復興段三小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0228",
+          "name": "大安段一小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0229",
+          "name": "大安段二小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0230",
+          "name": "大安段三小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0235",
+          "name": "懷生段一小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0236",
+          "name": "懷生段二小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0237",
+          "name": "懷生段三小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0238",
+          "name": "懷生段四小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0239",
+          "name": "辛亥段一小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0241",
+          "name": "辛亥段三小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0242",
+          "name": "辛亥段四小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "0243",
+          "name": "辛亥段五小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "1201",
+          "name": "仁愛段五小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "1202",
+          "name": "仁愛段六小段",
+          "officeCode": "AF"
+        },
+        {
+          "id": "1203",
+          "name": "辛亥段六小段",
+          "officeCode": "AF"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "中正區",
+      "sections": [
+        {
+          "id": "0001",
+          "name": "永昌段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0002",
+          "name": "永昌段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0003",
+          "name": "永昌段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0004",
+          "name": "永昌段四小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0005",
+          "name": "永昌段五小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0008",
+          "name": "河堤段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0009",
+          "name": "河堤段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0010",
+          "name": "河堤段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0011",
+          "name": "河堤段四小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0012",
+          "name": "河堤段五小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0013",
+          "name": "河堤段六小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0014",
+          "name": "南海段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0015",
+          "name": "南海段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0016",
+          "name": "南海段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0017",
+          "name": "南海段四小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0018",
+          "name": "南海段五小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0019",
+          "name": "福和段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0020",
+          "name": "福和段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0157",
+          "name": "永昌段六小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0158",
+          "name": "水源段(舊)",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0204",
+          "name": "中正段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0205",
+          "name": "中正段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0206",
+          "name": "中正段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0231",
+          "name": "臨沂段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0232",
+          "name": "臨沂段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0233",
+          "name": "臨沂段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0234",
+          "name": "臨沂段四小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0248",
+          "name": "成功段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0249",
+          "name": "成功段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0250",
+          "name": "成功段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0251",
+          "name": "公園段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0252",
+          "name": "公園段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0253",
+          "name": "公園段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0254",
+          "name": "城中段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0255",
+          "name": "城中段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0256",
+          "name": "城中段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "3102",
+          "name": "水源段(舊)",
+          "officeCode": "AA"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "name": "萬華區",
+      "sections": [
+        {
+          "id": "0006",
+          "name": "青年段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0007",
+          "name": "青年段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0024",
+          "name": "雙園段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0025",
+          "name": "雙園段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0026",
+          "name": "雙園段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0027",
+          "name": "莒光段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0028",
+          "name": "莒光段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0029",
+          "name": "莒光段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0030",
+          "name": "莒光段四小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0031",
+          "name": "華中段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0032",
+          "name": "華中段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0033",
+          "name": "華中段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0034",
+          "name": "華中段四小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0035",
+          "name": "華江段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0036",
+          "name": "華江段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0037",
+          "name": "華江段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0038",
+          "name": "萬大段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0039",
+          "name": "萬大段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0040",
+          "name": "直興段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0041",
+          "name": "直興段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0042",
+          "name": "直興段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0043",
+          "name": "萬華段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0044",
+          "name": "萬華段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0045",
+          "name": "漢中段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0046",
+          "name": "漢中段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0047",
+          "name": "漢中段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0048",
+          "name": "龍山段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0049",
+          "name": "龍山段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0244",
+          "name": "福星段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0245",
+          "name": "福星段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0246",
+          "name": "福星段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0247",
+          "name": "福星段四小段",
+          "officeCode": "AB"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "name": "大同區",
+      "sections": [
+        {
+          "id": "0257",
+          "name": "圓環段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0258",
+          "name": "圓環段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0259",
+          "name": "圓環段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0260",
+          "name": "市府段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0261",
+          "name": "市府段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0262",
+          "name": "市府段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0263",
+          "name": "延平段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0264",
+          "name": "延平段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0265",
+          "name": "延平段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0266",
+          "name": "玉泉段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0267",
+          "name": "玉泉段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0268",
+          "name": "迪化段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0269",
+          "name": "迪化段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0270",
+          "name": "迪化段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0271",
+          "name": "大龍段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0272",
+          "name": "大龍段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0273",
+          "name": "大龍段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0274",
+          "name": "橋北段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0275",
+          "name": "橋北段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0276",
+          "name": "橋北段三小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0277",
+          "name": "大同段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0278",
+          "name": "大同段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0279",
+          "name": "文昌段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0280",
+          "name": "文昌段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0281",
+          "name": "雙連段一小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0282",
+          "name": "雙連段二小段",
+          "officeCode": "AB"
+        },
+        {
+          "id": "0283",
+          "name": "雙連段三小段",
+          "officeCode": "AB"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "中山區",
+      "sections": [
+        {
+          "id": "0400",
+          "name": "中山段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0401",
+          "name": "中山段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0402",
+          "name": "中山段三小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0403",
+          "name": "中山段四小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0405",
+          "name": "北安段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0406",
+          "name": "北安段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0407",
+          "name": "北安段三小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0408",
+          "name": "北安段四小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0410",
+          "name": "正義段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0411",
+          "name": "正義段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0412",
+          "name": "正義段三小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0413",
+          "name": "正義段四小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0414",
+          "name": "吉林段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0415",
+          "name": "吉林段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0416",
+          "name": "吉林段三小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0417",
+          "name": "吉林段四小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0418",
+          "name": "吉林段五小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0419",
+          "name": "長安段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0420",
+          "name": "長安段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0421",
+          "name": "長安段三小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0422",
+          "name": "長安段四小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0423",
+          "name": "長春段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0424",
+          "name": "長春段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0425",
+          "name": "長春段三小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0427",
+          "name": "榮星段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0428",
+          "name": "榮星段三小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0429",
+          "name": "榮星段四小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0430",
+          "name": "榮星段五小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0431",
+          "name": "榮星段六小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0432",
+          "name": "榮星段七小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0434",
+          "name": "德惠段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0435",
+          "name": "德惠段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0436",
+          "name": "德惠段三小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0437",
+          "name": "德惠段四小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0450",
+          "name": "朱厝崙段(舊)",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0485",
+          "name": "大直段(舊)",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0513",
+          "name": "大佳段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0514",
+          "name": "大佳段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0520",
+          "name": "金泰段",
+          "officeCode": "AC"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "文山區",
+      "sections": [
+        {
+          "id": "0050",
+          "name": "景美段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0051",
+          "name": "景美段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0052",
+          "name": "景美段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0053",
+          "name": "景美段四小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0054",
+          "name": "景美段五小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0055",
+          "name": "萬慶段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0056",
+          "name": "萬慶段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0057",
+          "name": "萬慶段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0058",
+          "name": "萬隆段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0059",
+          "name": "萬隆段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0060",
+          "name": "興隆段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0061",
+          "name": "興隆段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0062",
+          "name": "興隆段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0063",
+          "name": "興隆段四小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0064",
+          "name": "興安段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0065",
+          "name": "興安段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0066",
+          "name": "興安段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0067",
+          "name": "興安段四小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0069",
+          "name": "木新段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0070",
+          "name": "華興段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0071",
+          "name": "華興段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0072",
+          "name": "華興段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0073",
+          "name": "華興段四小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0074",
+          "name": "實踐段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0075",
+          "name": "實踐段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0076",
+          "name": "實踐段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0081",
+          "name": "坡內坑段灰\u001bfbf1坑小段(舊)",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0083",
+          "name": "坡內坑段軍功坑小段(舊)",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0084",
+          "name": "坡內坑段抱子\u001bfc6b小段(舊)",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0086",
+          "name": "坡內坑段坡內坑小段(舊)",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0087",
+          "name": "坡內坑段新興小段(舊)",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0088",
+          "name": "坡內坑段小坑小段(舊)",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0100",
+          "name": "內湖段港墘小段(舊)",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0101",
+          "name": "內湖段樟\u001bfc6b小段(舊)",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0102",
+          "name": "內湖段溝子口小段(舊)",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0103",
+          "name": "內湖段蕃仔公館小段(舊)",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0108",
+          "name": "內湖段打鐵寮小段(舊)",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0110",
+          "name": "內湖段下崙尾小段(舊)",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0111",
+          "name": "內湖段木柵小段(舊)",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0114",
+          "name": "內湖段埤腹小段(舊)",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0115",
+          "name": "萬芳段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0116",
+          "name": "坡內坑段抱子\u001bfc6b坑小段(舊)",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0117",
+          "name": "公訓段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0118",
+          "name": "公訓段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0119",
+          "name": "公訓段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0120",
+          "name": "興泰段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0121",
+          "name": "興泰段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0122",
+          "name": "興泰段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0123",
+          "name": "萬芳段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0124",
+          "name": "萬芳段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0125",
+          "name": "木柵段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0126",
+          "name": "木柵段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0127",
+          "name": "木柵段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0128",
+          "name": "木柵段四小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0129",
+          "name": "富德段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0130",
+          "name": "富德段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0131",
+          "name": "富德段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0132",
+          "name": "博嘉段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0133",
+          "name": "博嘉段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0134",
+          "name": "博嘉段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0135",
+          "name": "老泉段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0136",
+          "name": "老泉段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0137",
+          "name": "老泉段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0138",
+          "name": "老泉段四小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0139",
+          "name": "指南段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0140",
+          "name": "指南段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0141",
+          "name": "指南段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0142",
+          "name": "指南段四小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0143",
+          "name": "頭廷段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0144",
+          "name": "頭廷段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0145",
+          "name": "頭廷段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0146",
+          "name": "頭廷段四小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0147",
+          "name": "草湳段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0148",
+          "name": "草湳段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0149",
+          "name": "草湳段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0150",
+          "name": "政大段一小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0151",
+          "name": "政大段二小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0152",
+          "name": "政大段三小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0153",
+          "name": "政大段四小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0154",
+          "name": "政大段五小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0155",
+          "name": "萬芳段四小段",
+          "officeCode": "AA"
+        },
+        {
+          "id": "0156",
+          "name": "博嘉段四小段",
+          "officeCode": "AA"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "南港區",
+      "sections": [
+        {
+          "id": "0656",
+          "name": "大豐段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0657",
+          "name": "大豐段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0658",
+          "name": "大豐段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0659",
+          "name": "中南段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0660",
+          "name": "中南段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0661",
+          "name": "中南段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0662",
+          "name": "中南段四小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0663",
+          "name": "中南段五小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0664",
+          "name": "玉成段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0665",
+          "name": "玉成段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0666",
+          "name": "玉成段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0667",
+          "name": "玉成段四小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0668",
+          "name": "玉成段五小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0669",
+          "name": "南港段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0670",
+          "name": "南港段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0671",
+          "name": "南港段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0672",
+          "name": "南港段四小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0673",
+          "name": "新光段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0674",
+          "name": "新光段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0675",
+          "name": "新光段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0676",
+          "name": "舊莊段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0677",
+          "name": "舊莊段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0678",
+          "name": "舊莊段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0679",
+          "name": "舊莊段四小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0680",
+          "name": "麗山段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0681",
+          "name": "麗山段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0682",
+          "name": "麗山段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0683",
+          "name": "麗山段四小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0684",
+          "name": "麗山段五小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0685",
+          "name": "橫科段橫科小段(舊)",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0699",
+          "name": "後山坡段(舊)",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0700",
+          "name": "南港三重埔段(舊)",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0701",
+          "name": "後山段(舊)",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0702",
+          "name": "東新庄子段(舊)",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0713",
+          "name": "經貿段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0714",
+          "name": "向陽段",
+          "officeCode": "AD"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "內湖區",
+      "sections": [
+        {
+          "id": "0453",
+          "name": "文德段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0454",
+          "name": "文德段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0455",
+          "name": "文德段三小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0456",
+          "name": "文德段四小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0457",
+          "name": "西湖段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0458",
+          "name": "西湖段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0459",
+          "name": "西湖段三小段(舊)",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0460",
+          "name": "康寧段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0461",
+          "name": "康寧段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0462",
+          "name": "康寧段三小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0463",
+          "name": "康寧段四小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0464",
+          "name": "碧湖段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0465",
+          "name": "碧湖段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0466",
+          "name": "碧湖段三小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0467",
+          "name": "碧湖段四小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0468",
+          "name": "碧湖段五小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0469",
+          "name": "潭美段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0470",
+          "name": "潭美段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0471",
+          "name": "潭美段三小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0472",
+          "name": "潭美段四小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0473",
+          "name": "東湖段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0474",
+          "name": "東湖段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0475",
+          "name": "東湖段三小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0479",
+          "name": "新里族段灣子小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0480",
+          "name": "新里族段十四分小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0486",
+          "name": "東湖段四小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0490",
+          "name": "大湖段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0491",
+          "name": "大湖段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0492",
+          "name": "大湖段三小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0493",
+          "name": "大湖段四小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0494",
+          "name": "東湖段五小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0495",
+          "name": "東湖段六小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0496",
+          "name": "東湖段七小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0498",
+          "name": "新里族段羊稠小段(舊)",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0499",
+          "name": "新里族段洲尾小段(舊)",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0504",
+          "name": "北勢湖段北勢湖小段(舊)",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0507",
+          "name": "碧山段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0508",
+          "name": "碧山段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0509",
+          "name": "碧山段三小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0510",
+          "name": "石潭段一小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0511",
+          "name": "石潭段二小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0512",
+          "name": "石潭段三小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0515",
+          "name": "社后段社后下小段(舊)",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0516",
+          "name": "東湖段八小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0517",
+          "name": "文德段五小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0518",
+          "name": "西湖段四小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0519",
+          "name": "石潭段四小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0521",
+          "name": "舊宗段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0522",
+          "name": "安康段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0523",
+          "name": "潭美段五小段",
+          "officeCode": "AC"
+        },
+        {
+          "id": "0524",
+          "name": "石潭段五小段",
+          "officeCode": "AC"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "name": "士林區",
+      "sections": [
+        {
+          "id": "0800",
+          "name": "天母段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0801",
+          "name": "天母段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0802",
+          "name": "天母段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0803",
+          "name": "天母段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0804",
+          "name": "蘭雅段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0805",
+          "name": "蘭雅段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0806",
+          "name": "蘭雅段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0807",
+          "name": "百齡段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0808",
+          "name": "百齡段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0809",
+          "name": "百齡段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0810",
+          "name": "百齡段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0811",
+          "name": "百齡段五小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0812",
+          "name": "光華段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0813",
+          "name": "光華段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0814",
+          "name": "光華段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0815",
+          "name": "光華段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0816",
+          "name": "陽明段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0817",
+          "name": "陽明段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0818",
+          "name": "陽明段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0819",
+          "name": "陽明段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0820",
+          "name": "福林段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0821",
+          "name": "福林段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0822",
+          "name": "福林段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0823",
+          "name": "三玉段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0824",
+          "name": "三玉段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0825",
+          "name": "三玉段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0826",
+          "name": "三玉段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0827",
+          "name": "三玉段五小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0828",
+          "name": "芝山段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0829",
+          "name": "芝山段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0830",
+          "name": "芝山段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0831",
+          "name": "福順段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0832",
+          "name": "福順段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0833",
+          "name": "福順段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0834",
+          "name": "永新段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0835",
+          "name": "永新段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0836",
+          "name": "永新段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0837",
+          "name": "永新段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0838",
+          "name": "海光段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0839",
+          "name": "海光段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0840",
+          "name": "海光段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0841",
+          "name": "中洲段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0842",
+          "name": "溪洲段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0843",
+          "name": "溪洲段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0844",
+          "name": "溪洲段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0845",
+          "name": "富安段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0846",
+          "name": "富安段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0847",
+          "name": "富安段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0848",
+          "name": "永平段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0849",
+          "name": "永平段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0850",
+          "name": "永平段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0851",
+          "name": "永平段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0852",
+          "name": "天山段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0853",
+          "name": "天山段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0854",
+          "name": "雙溪段重劃一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0857",
+          "name": "永福段拔子埔小段(舊)",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0858",
+          "name": "永福段莊子頂小段(舊)",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0860",
+          "name": "公館地段燒\u001bfbad寮小段(舊)",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0861",
+          "name": "公館地段新安小段(舊)",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0865",
+          "name": "菁礐段竹篙嶺小段(舊)",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0870",
+          "name": "草山段磺溪內小段(舊)",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0871",
+          "name": "草山段山豬湖小段(舊)",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0873",
+          "name": "草山段山子後小段(舊)",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0881",
+          "name": "三角埔段三角埔小段(舊)",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0944",
+          "name": "至善段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0945",
+          "name": "至善段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0946",
+          "name": "至善段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0947",
+          "name": "至善段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0948",
+          "name": "至善段五小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0949",
+          "name": "至善段六小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0950",
+          "name": "翠山段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0951",
+          "name": "翠山段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0953",
+          "name": "力行段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0954",
+          "name": "力行段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0955",
+          "name": "力行段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0956",
+          "name": "芝蘭段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0957",
+          "name": "芝蘭段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0958",
+          "name": "芝蘭段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0959",
+          "name": "芝蘭段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0960",
+          "name": "華岡段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0961",
+          "name": "華岡段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0962",
+          "name": "華岡段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0963",
+          "name": "華岡段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0964",
+          "name": "平等段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0965",
+          "name": "平等段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0966",
+          "name": "平等段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0967",
+          "name": "天玉段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0968",
+          "name": "天玉段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0969",
+          "name": "天玉段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0970",
+          "name": "菁山段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0971",
+          "name": "菁山段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0972",
+          "name": "溪山段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0973",
+          "name": "溪山段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0974",
+          "name": "溪山段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0996",
+          "name": "至善段七小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0997",
+          "name": "華岡段五小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0998",
+          "name": "新安段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0999",
+          "name": "新安段五小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "1002",
+          "name": "百齡段六小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "1003",
+          "name": "新安段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "1004",
+          "name": "新安段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "1005",
+          "name": "新安段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "1007",
+          "name": "福德洋段舊街小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "1010",
+          "name": "社子段葫蘆堵小段(舊)",
+          "officeCode": "AE"
+        },
+        {
+          "id": "1011",
+          "name": "湳雅段德行小段(舊)",
+          "officeCode": "AE"
+        },
+        {
+          "id": "1013",
+          "name": "新安段六小段",
+          "officeCode": "AE"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "name": "北投區",
+      "sections": [
+        {
+          "id": "0883",
+          "name": "振興段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0884",
+          "name": "振興段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0885",
+          "name": "振興段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0886",
+          "name": "振興段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0887",
+          "name": "文林段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0888",
+          "name": "文林段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0889",
+          "name": "文林段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0890",
+          "name": "文林段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0891",
+          "name": "文林段五小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0892",
+          "name": "立農段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0893",
+          "name": "立農段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0894",
+          "name": "立農段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0895",
+          "name": "立農段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0896",
+          "name": "立農段五小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0897",
+          "name": "新民段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0898",
+          "name": "新民段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0899",
+          "name": "新民段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0900",
+          "name": "新民段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0901",
+          "name": "開明段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0902",
+          "name": "開明段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0903",
+          "name": "開明段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0904",
+          "name": "大業段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0905",
+          "name": "大業段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0906",
+          "name": "大業段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0907",
+          "name": "大業段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0908",
+          "name": "溫泉段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0909",
+          "name": "溫泉段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0910",
+          "name": "溫泉段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0911",
+          "name": "溫泉段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0912",
+          "name": "奇岩段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0913",
+          "name": "奇岩段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0914",
+          "name": "奇岩段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0915",
+          "name": "奇岩段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0916",
+          "name": "奇岩段五小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0918",
+          "name": "頂北投段山腳小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0919",
+          "name": "頂北投段十八分小段(舊)",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0921",
+          "name": "北投段(舊)",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0922",
+          "name": "唭哩岸段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0923",
+          "name": "嗄嘮別段嗄嘮別小段(舊)",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0926",
+          "name": "桃源段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0927",
+          "name": "桃源段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0928",
+          "name": "桃源段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0929",
+          "name": "秀山段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0930",
+          "name": "秀山段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0931",
+          "name": "秀山段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0932",
+          "name": "關渡段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0933",
+          "name": "關渡段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0934",
+          "name": "關渡段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0935",
+          "name": "八仙段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0936",
+          "name": "八仙段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0937",
+          "name": "豐年段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0938",
+          "name": "豐年段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0939",
+          "name": "豐年段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0940",
+          "name": "豐年段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0941",
+          "name": "洲美段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0942",
+          "name": "洲美段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0952",
+          "name": "大業段五小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0975",
+          "name": "行義段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0976",
+          "name": "行義段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0977",
+          "name": "行義段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0978",
+          "name": "行義段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0979",
+          "name": "崇仰段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0980",
+          "name": "崇仰段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0981",
+          "name": "崇仰段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0982",
+          "name": "崇仰段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0983",
+          "name": "泉源段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0984",
+          "name": "泉源段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0985",
+          "name": "泉源段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0986",
+          "name": "泉源段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0987",
+          "name": "大屯段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0988",
+          "name": "大屯段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0989",
+          "name": "大屯段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0990",
+          "name": "大屯段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0991",
+          "name": "湖山段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0992",
+          "name": "湖山段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0993",
+          "name": "湖山段三小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0994",
+          "name": "湖田段一小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "0995",
+          "name": "湖田段二小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "1000",
+          "name": "桃源段四小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "1001",
+          "name": "桃源段五小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "1012",
+          "name": "奇岩段六小段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "1014",
+          "name": "三合段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "1015",
+          "name": "新洲美段",
+          "officeCode": "AE"
+        },
+        {
+          "id": "1016",
+          "name": "軟橋段",
+          "officeCode": "AE"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "name": "信義區",
+      "sections": [
+        {
+          "id": "0618",
+          "name": "逸仙段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0619",
+          "name": "逸仙段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0624",
+          "name": "三興段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0625",
+          "name": "三興段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0626",
+          "name": "三興段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0627",
+          "name": "永春段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0628",
+          "name": "永春段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0629",
+          "name": "永春段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0630",
+          "name": "永吉段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0631",
+          "name": "永吉段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0632",
+          "name": "永吉段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0633",
+          "name": "永吉段四小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0634",
+          "name": "虎林段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0636",
+          "name": "虎林段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0637",
+          "name": "虎林段四小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0638",
+          "name": "吳興段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0639",
+          "name": "吳興段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0640",
+          "name": "吳興段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0641",
+          "name": "信義段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0642",
+          "name": "信義段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0643",
+          "name": "祥和段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0644",
+          "name": "祥和段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0645",
+          "name": "祥和段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0646",
+          "name": "祥和段四小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0647",
+          "name": "雅祥段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0648",
+          "name": "雅祥段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0649",
+          "name": "雅祥段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0650",
+          "name": "雅祥段四小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0651",
+          "name": "福德段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0652",
+          "name": "福德段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0653",
+          "name": "福德段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0654",
+          "name": "福德段四小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0687",
+          "name": "信義段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0688",
+          "name": "信義段四小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0689",
+          "name": "信義段五小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0703",
+          "name": "虎林段五小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0707",
+          "name": "犂和段一小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0708",
+          "name": "犂和段二小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0709",
+          "name": "犂和段三小段",
+          "officeCode": "AD"
+        },
+        {
+          "id": "0710",
+          "name": "犂和段四小段",
+          "officeCode": "AD"
+        }
+      ]
+    }
+  ]
+}

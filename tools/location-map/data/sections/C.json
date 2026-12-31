@@ -1,0 +1,899 @@
+{
+  "city": "C",
+  "cityName": "基隆市",
+  "generated": "2026-11-21",
+  "towns": [
+    {
+      "id": "01",
+      "name": "中正區",
+      "sections": [
+        {
+          "id": "0001",
+          "name": "日新段一小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0002",
+          "name": "日新段二小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0003",
+          "name": "日新段三小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0004",
+          "name": "日新段四小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0005",
+          "name": "日新段五小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0006",
+          "name": "日新段六小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0007",
+          "name": "日新段七小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0008",
+          "name": "忠義段一小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0009",
+          "name": "忠義段二小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0010",
+          "name": "忠義段三小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0011",
+          "name": "忠義段四小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0012",
+          "name": "忠義段五小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0013",
+          "name": "忠義段六小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0014",
+          "name": "港灣段一小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0015",
+          "name": "港灣段二小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0016",
+          "name": "港灣段三小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0017",
+          "name": "港灣段四小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0018",
+          "name": "中濱段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0019",
+          "name": "祥豐段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0020",
+          "name": "港濱段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0021",
+          "name": "和平段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0022",
+          "name": "八斗子段牛稠嶺小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0023",
+          "name": "八斗子段砂子園小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0024",
+          "name": "長潭段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0025",
+          "name": "正隆段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0026",
+          "name": "彭佳嶼段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0126",
+          "name": "基隆嶼段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0127",
+          "name": "棉花嶼段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0151",
+          "name": "東岸段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0152",
+          "name": "東海段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0300",
+          "name": "調和段",
+          "officeCode": "CD"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "七堵區",
+      "sections": [
+        {
+          "id": "0027",
+          "name": "八堵段八堵北小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0029",
+          "name": "七堵段連柑宅小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0033",
+          "name": "鶯歌石段石厝坑小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0035",
+          "name": "草濫段拔西猴小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0036",
+          "name": "草濫段後旦旦小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0037",
+          "name": "草濫段小坑小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0038",
+          "name": "草濫段草濫小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0039",
+          "name": "五堵段五堵北小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0040",
+          "name": "五堵段五堵南小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0041",
+          "name": "五堵段下坡小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0042",
+          "name": "瑪陵坑段東勢上股小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0043",
+          "name": "瑪陵坑段東勢中股小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0044",
+          "name": "瑪陵坑段東勢下股小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0045",
+          "name": "瑪陵坑段西勢內寮小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0046",
+          "name": "瑪陵坑段西勢仙洞湖小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0047",
+          "name": "瑪陵坑段西勢面桶寮小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0048",
+          "name": "六堵段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0050",
+          "name": "友蚋段港口小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0051",
+          "name": "友蚋段七分寮小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0052",
+          "name": "友蚋段十四坑小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0053",
+          "name": "友蚋段赤皮湖小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0054",
+          "name": "友蚋段興化坑小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0055",
+          "name": "友蚋段鹿寮小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0056",
+          "name": "友蚋段樟空湖小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0123",
+          "name": "明德段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0124",
+          "name": "大華段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0125",
+          "name": "工建段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0135",
+          "name": "溪頭段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0136",
+          "name": "長安段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0137",
+          "name": "台五線段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0142",
+          "name": "舊站段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0200",
+          "name": "自強段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0201",
+          "name": "新八堵段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0202",
+          "name": "長興段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0203",
+          "name": "泰安段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0204",
+          "name": "新連柑宅段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0205",
+          "name": "北五堵段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0206",
+          "name": "友一段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0207",
+          "name": "友二段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0208",
+          "name": "友二東段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0209",
+          "name": "新西勢面桶寮段",
+          "officeCode": "CD"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "暖暖區",
+      "sections": [
+        {
+          "id": "0058",
+          "name": "暖暖段東勢坑小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0059",
+          "name": "暖暖段西勢坑小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0060",
+          "name": "暖暖段過港小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0061",
+          "name": "暖暖段外西勢小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0062",
+          "name": "暖暖段暖暖小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0063",
+          "name": "碇內段碇內小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0064",
+          "name": "碇內段溪西股小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0065",
+          "name": "八堵段八堵南小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0066",
+          "name": "八德段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0067",
+          "name": "源遠段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0068",
+          "name": "過港段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0138",
+          "name": "金華段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0148",
+          "name": "新暖碇段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0149",
+          "name": "新溪西股段",
+          "officeCode": "CD"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "仁愛區",
+      "sections": [
+        {
+          "id": "0069",
+          "name": "海濱段一小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0070",
+          "name": "海濱段二小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0071",
+          "name": "海濱段三小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0072",
+          "name": "新店段一小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0073",
+          "name": "新店段二小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0074",
+          "name": "新店段三小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0075",
+          "name": "新店段四小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0076",
+          "name": "復興段一小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0077",
+          "name": "復興段二小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0078",
+          "name": "復興段三小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0079",
+          "name": "中央段一小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0080",
+          "name": "中央段二小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0081",
+          "name": "中央段三小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0082",
+          "name": "中央段四小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0083",
+          "name": "中興段一小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0084",
+          "name": "中興段二小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0085",
+          "name": "中興段三小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0086",
+          "name": "延平段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0087",
+          "name": "南榮段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0088",
+          "name": "南新段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0089",
+          "name": "德厚段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0090",
+          "name": "成功段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0091",
+          "name": "延年段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0306",
+          "name": "英仁段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0400",
+          "name": "站前段",
+          "officeCode": "CD"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "name": "中山區",
+      "sections": [
+        {
+          "id": "0092",
+          "name": "中山段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0093",
+          "name": "太平段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0094",
+          "name": "大德段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0095",
+          "name": "仁德段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0096",
+          "name": "中和段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0097",
+          "name": "內木山段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0098",
+          "name": "外木山段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0099",
+          "name": "仙洞段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0104",
+          "name": "榮華段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0139",
+          "name": "協和段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0140",
+          "name": "德安段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0141",
+          "name": "德育段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0146",
+          "name": "新仙洞段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0147",
+          "name": "新中山段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0500",
+          "name": "港西段",
+          "officeCode": "CD"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "name": "安樂區",
+      "sections": [
+        {
+          "id": "0030",
+          "name": "鶯歌石段石皮瀨小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0031",
+          "name": "鶯歌石段新山小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0032",
+          "name": "鶯歌石段鶯歌石小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0034",
+          "name": "港口段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0057",
+          "name": "安國段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0100",
+          "name": "大竿林段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0101",
+          "name": "觀音段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0102",
+          "name": "保定段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0103",
+          "name": "西定段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0105",
+          "name": "大武崙段外寮小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0106",
+          "name": "大武崙段內寮小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0107",
+          "name": "大武崙段武崙小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0128",
+          "name": "代天府段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0129",
+          "name": "新崙段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0130",
+          "name": "情人湖段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0131",
+          "name": "新會段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0132",
+          "name": "武嶺段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0133",
+          "name": "新城段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0134",
+          "name": "麥金段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0143",
+          "name": "新武段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0144",
+          "name": "武訓段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0145",
+          "name": "代天府一段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0600",
+          "name": "港口橋段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0601",
+          "name": "湖海段",
+          "officeCode": "CD"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "name": "信義區",
+      "sections": [
+        {
+          "id": "0108",
+          "name": "中正段一小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0109",
+          "name": "中正段二小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0110",
+          "name": "中正段三小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0111",
+          "name": "東信段一小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0112",
+          "name": "東信段二小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0113",
+          "name": "東信段三小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0114",
+          "name": "東信段四小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0115",
+          "name": "福祿段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0116",
+          "name": "田寮段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0117",
+          "name": "東明段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0118",
+          "name": "深澳坑段深澳坑小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0119",
+          "name": "深澳坑段槓子寮小段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0120",
+          "name": "深澳坑段深澳坑口小段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0121",
+          "name": "光明段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0122",
+          "name": "大水窟段(舊)",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0301",
+          "name": "深美段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0302",
+          "name": "培德段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0303",
+          "name": "深澳段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0304",
+          "name": "基瑞段",
+          "officeCode": "CD"
+        },
+        {
+          "id": "0305",
+          "name": "六和段",
+          "officeCode": "CD"
+        }
+      ]
+    }
+  ]
+}

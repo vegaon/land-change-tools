@@ -1,0 +1,681 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  color: #0f172a;
+  background: #f1f5f9;
+  line-height: 1.5;
+}
+
+.page-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  margin-bottom: 20px;
+}
+
+.header-main {
+  flex: 1 1 520px;
+  min-width: 0;
+}
+
+.page-header h1 {
+  margin: 0 0 6px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 0.92rem;
+  color: #475569;
+}
+
+.subtitle code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.88em;
+  background: #e2e8f0;
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+.version-badge {
+  flex: 0 0 auto;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #334155;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  padding: 4px 12px;
+  white-space: nowrap;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+}
+
+.panel h2 {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.form-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 18px;
+}
+
+/* 硬規則：每一個「標籤＋輸入框」皆為不可分割的單一 flex item，任何寬度均不得換行拆成兩行 */
+.field-item {
+  display: inline-flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  max-width: 100%;
+  min-width: 0;
+  flex: 0 1 auto;
+}
+
+.field-item label {
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #1e293b;
+}
+
+.field-item select,
+.field-item textarea,
+.field-item input {
+  font: inherit;
+  font-size: 0.95rem;
+  color: #0f172a;
+  background: #ffffff;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  padding: 7px 10px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.field-item select {
+  flex: 1 1 auto;
+  width: auto;
+}
+
+.field-item-landno {
+  flex: 1 1 320px;
+  max-width: 100%;
+}
+
+.field-item-landno textarea {
+  flex: 1 1 auto;
+  width: 340px;
+  max-width: 100%;
+  min-height: 42px;
+  resize: vertical;
+  white-space: pre-wrap;
+}
+
+#landNoInput {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.field-actions {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  padding: 9px 18px;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+.btn-primary {
+  background: #1d4ed8;
+  color: #ffffff;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #1e40af;
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.btn-secondary {
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.btn-secondary:hover {
+  background: #115e59;
+}
+
+.meta-hint {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.status-box {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  white-space: pre-line;
+}
+
+.status-box.info {
+  background: #eff6ff;
+  border: 1px solid #93c5fd;
+  color: #1e3a8a;
+}
+
+.status-box.success {
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  color: #166534;
+}
+
+.status-box.error {
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #991b1b;
+}
+
+.hidden {
+  display: none;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.info-table th,
+.info-table td {
+  padding: 8px 10px;
+  border: 1px solid #e2e8f0;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.info-table th {
+  background: #f8fafc;
+  color: #334155;
+  font-weight: 600;
+}
+
+.preview-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.preview-header h2 {
+  margin: 0 0 4px;
+}
+
+.file-hint {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #475569;
+  word-break: break-all;
+}
+
+.preview-frame {
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #e2e8f0;
+}
+
+.preview-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.output-options {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+}
+
+.output-options-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  flex: 1 1 560px;
+  min-width: 0;
+}
+
+.output-group-title {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #1e293b;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.output-checkboxes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+/* 每個「勾選框＋標籤」必須為不可分割單位，窄螢幕不得拆行 */
+.output-option {
+  display: inline-flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-size: 0.92rem;
+  color: #0f172a;
+  cursor: pointer;
+}
+
+.output-option input[type="checkbox"],
+.output-option input[type="radio"] {
+  margin: 0;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.site-label-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  flex: 1 1 100%;
+  min-width: 0;
+}
+
+.site-label-radios {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+.site-case-field input {
+  width: 240px;
+}
+
+.field-item input:disabled {
+  background: #f1f5f9;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+.generated-files {
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.generated-files h3 {
+  margin: 0 0 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.generated-files-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.generated-file-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  padding: 8px 10px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.88rem;
+}
+
+.generated-file-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  min-width: 0;
+}
+
+.generated-file-name {
+  font-weight: 600;
+  color: #0f172a;
+  word-break: break-all;
+}
+
+.generated-file-spec {
+  color: #475569;
+  white-space: nowrap;
+}
+
+.generated-file-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.btn-mini {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  border-radius: 5px;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  border: 1px solid #94a3b8;
+  background: #ffffff;
+  color: #1e293b;
+}
+
+.btn-mini:hover {
+  background: #f1f5f9;
+}
+
+.btn-mini-download {
+  border-color: #0f766e;
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.btn-mini-download:hover {
+  background: #115e59;
+}
+
+/* 基地放大圖暫停提供（2026-11-22：待接上地籍界線後再開放） */
+.output-paused-note {
+  color: #b45309;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* v1.4 鄰近回收場標示 */
+.recycler-panel {
+  flex: 1 1 100%;
+  min-width: 0;
+  padding: 12px 14px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+.recycler-panel.hidden {
+  display: none;
+}
+
+.recycler-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  margin-bottom: 10px;
+}
+
+.recycler-meta .field-item {
+  flex: 1 1 200px;
+}
+
+.recycler-list-field {
+  display: flex;
+  white-space: normal;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+}
+
+.recycler-list-field textarea,
+.recycler-statement textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.recycler-hint {
+  margin: 6px 0 0;
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+.recycler-notes {
+  margin: 10px 0 0;
+  color: #b45309;
+  font-size: 0.9rem;
+}
+
+.recycler-notes:empty {
+  display: none;
+}
+
+.recycler-confirm {
+  margin-top: 12px;
+  white-space: normal;
+  flex-shrink: 1;
+}
+
+.recycler-statement {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.recycler-statement .btn-mini {
+  flex-shrink: 0;
+}
+
+.recycler-statement textarea {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+/* v1.5 名單查詢與可縮放地圖 */
+.field-actions {
+  gap: 10px;
+}
+
+.registry-table {
+  min-width: 560px;
+}
+
+#mapStatus {
+  min-height: 1.4em;
+  margin: 0 0 6px;
+}
+
+.recycler-source,
+.registry-filter,
+.livemap-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin-bottom: 10px;
+}
+
+#registryPanel.hidden,
+#manualPanel.hidden,
+#registryResult.hidden {
+  display: none;
+}
+
+.btn-tool {
+  padding: 9px 16px;
+  font: inherit;
+  font-weight: 600;
+  color: #1d4ed8;
+  background: #fff;
+  border: 1px solid #1d4ed8;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-tool:disabled,
+#captureBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#captureBtn {
+  border: 0;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.recycler-hint.is-error {
+  color: #b91c1c;
+}
+
+.registry-filter {
+  margin-top: 10px;
+}
+
+.registry-filter input[type="search"] {
+  flex: 1 1 220px;
+  min-width: 0;
+  padding: 8px 10px;
+  font: inherit;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.registry-table-wrap {
+  max-height: 420px;
+  overflow: auto;
+}
+
+.registry-table td {
+  white-space: normal;
+  vertical-align: top;
+}
+
+.registry-table small {
+  color: #64748b;
+}
+
+.registry-away {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+  font-size: 0.9em;
+}
+
+.registry-coord {
+  width: 170px;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin-top: 4px;
+  padding: 4px 6px;
+  font: inherit;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+}
+
+.livemap-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.livemap-head h2 {
+  margin: 0;
+}
+
+.livemap {
+  width: 100%;
+  max-width: 760px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  z-index: 0;
+}
+
+.livemap-label {
+  color: #8b0000;
+  font-weight: 700;
+  border: 1px solid #8b0000;
+  padding: 1px 6px;
+}

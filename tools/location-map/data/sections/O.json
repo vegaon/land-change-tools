@@ -1,0 +1,863 @@
+{
+  "city": "O",
+  "cityName": "新竹市",
+  "generated": "2026-11-21",
+  "towns": [
+    {
+      "id": "01",
+      "name": "新竹市",
+      "sections": [
+        {
+          "id": "0001",
+          "name": "東門段一小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0002",
+          "name": "東門段二小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0003",
+          "name": "東門段三小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0004",
+          "name": "榮光段一小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0005",
+          "name": "榮光段二小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0006",
+          "name": "榮光段三小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0007",
+          "name": "親仁段一小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0008",
+          "name": "親仁段二小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0009",
+          "name": "中央段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0010",
+          "name": "復中段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0011",
+          "name": "光華段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0012",
+          "name": "民主段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0013",
+          "name": "東山段一小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0014",
+          "name": "東山段二小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0015",
+          "name": "東光段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0016",
+          "name": "中華段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0017",
+          "name": "東明段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0018",
+          "name": "光復段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0019",
+          "name": "成功段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0020",
+          "name": "溪埔子段溪埔子小段(舊)",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0023",
+          "name": "二十張犁段二十張犁小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0025",
+          "name": "九甲埔段九甲埔小段(舊)",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0026",
+          "name": "九甲埔段埔頂崁腳小段(舊)",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0027",
+          "name": "赤土崎段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0028",
+          "name": "埔頂段(舊)",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0029",
+          "name": "金山面段(舊)",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0030",
+          "name": "柴梳山段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0031",
+          "name": "科園段科園小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0032",
+          "name": "科園段龍山小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0033",
+          "name": "南門段一小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0034",
+          "name": "南門段二小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0035",
+          "name": "南門段三小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0036",
+          "name": "南門段四小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0037",
+          "name": "竹蓮段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0038",
+          "name": "新興段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0039",
+          "name": "青草湖段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0040",
+          "name": "西門段一小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0041",
+          "name": "西門段二小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0042",
+          "name": "西門段三小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0043",
+          "name": "聚吉段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0044",
+          "name": "中雅段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0045",
+          "name": "客雅段(舊)",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0046",
+          "name": "北門段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0047",
+          "name": "中山段一小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0048",
+          "name": "中山段二小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0049",
+          "name": "中山段三小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0050",
+          "name": "民富段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0051",
+          "name": "崙子段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0052",
+          "name": "武陵段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0053",
+          "name": "福林段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0055",
+          "name": "自由段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0056",
+          "name": "舊社段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0057",
+          "name": "湳雅段(舊)",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0058",
+          "name": "苦苓腳段(舊)",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0059",
+          "name": "槺榔段(舊)",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0061",
+          "name": "十塊寮段蟹仔埔小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0062",
+          "name": "油車港段(舊)",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0066",
+          "name": "香山段(舊)",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0067",
+          "name": "牛埔段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0068",
+          "name": "香山坑段(舊)",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0069",
+          "name": "茄苳湖段(舊)",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0070",
+          "name": "海山罟段(舊)",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0071",
+          "name": "鹽水港段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0072",
+          "name": "南隘段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0075",
+          "name": "楊寮段南油車港小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0076",
+          "name": "浸水段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0077",
+          "name": "榮新段榮新小段(舊)",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0078",
+          "name": "榮新段北區小段(舊)",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0079",
+          "name": "忠孝段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0080",
+          "name": "仁愛段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0081",
+          "name": "信義段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0082",
+          "name": "和平段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0083",
+          "name": "唐高段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0084",
+          "name": "中興段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0085",
+          "name": "三姓段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0086",
+          "name": "新莊段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0087",
+          "name": "關東段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0088",
+          "name": "長春段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0089",
+          "name": "復興段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0090",
+          "name": "光武段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0091",
+          "name": "國道段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0092",
+          "name": "民主段一小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0093",
+          "name": "香濱段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0094",
+          "name": "香中段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0095",
+          "name": "香美段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0096",
+          "name": "大庄段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0097",
+          "name": "美山段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0098",
+          "name": "朝山段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0099",
+          "name": "科學段一小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0100",
+          "name": "科學段二小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0101",
+          "name": "科學段三小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0102",
+          "name": "建華段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0103",
+          "name": "育賢段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0104",
+          "name": "光鎮段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0105",
+          "name": "柴橋段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0106",
+          "name": "曲溪段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0107",
+          "name": "成德段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0108",
+          "name": "新興段一小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0109",
+          "name": "朝山段一小段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0110",
+          "name": "康朗段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0111",
+          "name": "竹港段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0112",
+          "name": "新港段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0113",
+          "name": "康樂段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0114",
+          "name": "南寮段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0115",
+          "name": "中寮段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0116",
+          "name": "西濱段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0117",
+          "name": "海濱段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0118",
+          "name": "港北段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0119",
+          "name": "東濱段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0120",
+          "name": "筧橋段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0121",
+          "name": "古賢段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0122",
+          "name": "新雅段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0123",
+          "name": "富山段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0124",
+          "name": "港南段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0125",
+          "name": "華江段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0126",
+          "name": "新航段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0127",
+          "name": "虎林段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0128",
+          "name": "虎山段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0129",
+          "name": "南華段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0130",
+          "name": "千甲段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0131",
+          "name": "隆恩段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0132",
+          "name": "水源段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0133",
+          "name": "溪橋段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0134",
+          "name": "前溪段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0135",
+          "name": "金山段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0138",
+          "name": "東橋段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0139",
+          "name": "介壽段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0140",
+          "name": "仙水段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0141",
+          "name": "大學段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0142",
+          "name": "仙宮段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0143",
+          "name": "高翠段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0144",
+          "name": "高峰段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0145",
+          "name": "古峰段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0146",
+          "name": "翠湖段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0147",
+          "name": "南湖段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0148",
+          "name": "雅溪段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0149",
+          "name": "明湖段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0150",
+          "name": "美城段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0151",
+          "name": "東香段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0152",
+          "name": "柑林段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0153",
+          "name": "香村段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0154",
+          "name": "力行段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0155",
+          "name": "醫專段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0156",
+          "name": "師院段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0157",
+          "name": "南興段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0158",
+          "name": "內湖段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0159",
+          "name": "中隘段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0160",
+          "name": "見樂段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0161",
+          "name": "樹下段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0162",
+          "name": "香雅段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0163",
+          "name": "茄苳段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0164",
+          "name": "延壽段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0165",
+          "name": "大湖段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0166",
+          "name": "海山段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0167",
+          "name": "青山段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0168",
+          "name": "長興段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0169",
+          "name": "鹽水段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0170",
+          "name": "五福段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0171",
+          "name": "麗園段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0172",
+          "name": "湖港段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0173",
+          "name": "南港段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0174",
+          "name": "海埔段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0175",
+          "name": "科技段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0176",
+          "name": "風空段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0177",
+          "name": "南勢段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0178",
+          "name": "台肥段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0179",
+          "name": "金雅段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0180",
+          "name": "士林段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0802",
+          "name": "水田段",
+          "officeCode": "OA"
+        },
+        {
+          "id": "0804",
+          "name": "三民段(舊)",
+          "officeCode": "OA"
+        }
+      ]
+    }
+  ]
+}
